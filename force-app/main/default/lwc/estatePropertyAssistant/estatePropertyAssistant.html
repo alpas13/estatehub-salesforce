@@ -1,0 +1,100 @@
+<template>
+  <section class="estate-assistant" aria-labelledby="assistant-title">
+    <header class="estate-assistant__header">
+      <span class="estate-assistant__badge" aria-hidden="true">✦</span>
+      <div>
+        <h2 id="assistant-title" class="estate-assistant__title">
+          Smart search
+        </h2>
+        <p class="estate-assistant__subtitle">
+          Describe what you're looking for
+        </p>
+      </div>
+    </header>
+
+    <div
+      class="estate-assistant__chat"
+      role="log"
+      aria-live="polite"
+      aria-busy={isThinking}
+    >
+      <template if:true={isIdle}>
+        <p class="estate-assistant__hint">
+          For example: 2-bed flat to buy in Berlin under 350k
+        </p>
+      </template>
+
+      <template if:true={askedQuery}>
+        <p class="estate-assistant__bubble estate-assistant__bubble--user">
+          {askedQuery}
+        </p>
+      </template>
+
+      <template if:true={isThinking}>
+        <p class="estate-assistant__bubble">Thinking…</p>
+      </template>
+
+      <template if:true={isResults}>
+        <div class="estate-assistant__bubble">
+          <p data-testid="assistant-result">{message}</p>
+          <template if:true={criteriaSummary}>
+            <p class="estate-assistant__filters">Filters: {criteriaSummary}</p>
+          </template>
+        </div>
+        <ul class="estate-assistant__cards">
+          <template for:each={visibleMatches} for:item="p">
+            <li key={p.id}>
+              <c-estate-property-card
+                property={p}
+                variant="list"
+                data-slug={p.slug}
+                onclick={handleSelect}
+              ></c-estate-property-card>
+            </li>
+          </template>
+        </ul>
+      </template>
+
+      <template if:true={isError}>
+        <p
+          class="estate-assistant__bubble estate-assistant__bubble--error"
+          role="alert"
+        >
+          {message}
+        </p>
+      </template>
+
+      <template if:true={isLicenseNote}>
+        <p class="estate-assistant__bubble" role="note">
+          Native Salesforce AI (Agentforce / Einstein) needs a licensed org and
+          is not available here. Use the default assistant mode instead.
+        </p>
+      </template>
+    </div>
+
+    <form class="estate-assistant__composer" onsubmit={handleSubmit}>
+      <label class="slds-assistive-text" for="assistant-q">
+        Describe what you are looking for
+      </label>
+      <input
+        id="assistant-q"
+        class="estate-assistant__input"
+        type="text"
+        data-testid="assistant-input"
+        placeholder="Ask about listings…"
+        autocomplete="off"
+        value={query}
+        oninput={handleInput}
+      />
+      <button
+        class="estate-assistant__send"
+        type="submit"
+        data-testid="assistant-send"
+        aria-label="Send"
+        disabled={sendDisabled}
+      >
+        <span aria-hidden="true">↑</span>
+      </button>
+    </form>
+  </section>
+</template>

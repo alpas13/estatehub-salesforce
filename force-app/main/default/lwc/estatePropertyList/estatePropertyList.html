@@ -1,0 +1,43 @@
+<template>
+  <template if:true={showGrid}>
+    <div role="list" class="estate-grid" data-testid="property-grid">
+      <template for:each={rows} for:item="p">
+        <div role="listitem" key={p.id}>
+          <c-estate-property-card
+            property={p}
+            show-favorite={showFavorite}
+            favorite-state={p.isFavorite}
+          ></c-estate-property-card>
+        </div>
+      </template>
+    </div>
+    <template if:true={hasMore}>
+      <div class="estate-list__more">
+        <button
+          type="button"
+          class="estate-list__load-more"
+          data-testid="load-more"
+          onclick={handleLoadMore}
+        >
+          Load more
+        </button>
+      </div>
+    </template>
+  </template>
+
+  <template if:true={isEmpty}>
+    <c-estate-error-panel
+      variant="empty"
+      heading="No properties found"
+      action-label="Reset filters"
+      onaction={handleResetRequest}
+    ></c-estate-error-panel>
+  </template>
+
+  <template if:true={hasError}>
+    <c-estate-error-panel
+      variant="error"
+      friendly-message="Something went wrong while loading properties."
+    ></c-estate-error-panel>
+  </template>
+</template>

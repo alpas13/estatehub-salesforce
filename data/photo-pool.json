@@ -1,0 +1,152 @@
+{
+  "_note": "Demo photo pool. Values are Unsplash CDN base URLs without a query string; sizing parameters are appended when seed data is generated.",
+  "_license": "Unsplash License - free for commercial use, no attribution required. All entries verified as standard (non Unsplash+) photos.",
+  "exterior": [
+    {
+      "url": "https://images.unsplash.com/photo-1691425700585-c108acad6467",
+      "note": "white apartment facade, Amsterdam"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1628012209120-d9db7abf7eab",
+      "note": "minimalist white building, France"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1513584684374-8bab748fbf90",
+      "note": "Bauhaus two-storey house, winter"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9",
+      "note": "white villa facade, Spain"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1523217582562-09d0def993a6",
+      "note": "white concrete house, greenery"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914",
+      "note": "white and brown concrete building"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1721815693498-cc28507c0ba2",
+      "note": "two-storey house with balconies"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1464082354059-27db6ce50048",
+      "note": "colorful terraced houses, Oxford"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1519380400109-9ef80d934359",
+      "note": "five-storey brick apartment, Belgium"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1588846367931-6fd391c119d8",
+      "note": "grey brick terrace, Cambridge"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1698431194884-295617261396",
+      "note": "brick row houses, red door"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1618660920685-4505debb785a",
+      "note": "brown and white townhouse, London"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1722062767419-ff110d4e7db7",
+      "note": "brick house with yellow door"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1644643172766-4604c1af6804",
+      "note": "brick facade with blue shutters"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1601041597271-71988152f98b",
+      "note": "brown brick house, white door"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1641317113946-d11cf2e1a108",
+      "note": "red brick house among trees"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1571942930656-6b68313bb032",
+      "note": "brown and white concrete residence"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1783197677947-12060a1405fe",
+      "note": "grey farmhouse with porch"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1768768736208-b8f0e498e174",
+      "note": "blue two-storey house, shutters"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1628744448840-55bdb2497bd4",
+      "note": "modern white and brown facade"
+    }
+  ],
+  "living": [
+    {
+      "url": "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92",
+      "note": "living room with large window"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1616047006789-b7af5afb8c20",
+      "note": "tan leather sectional sofa"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1598928506311-c55ded91a20c",
+      "note": "white sofas, marble fireplace"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1605774337664-7a846e9cdf17",
+      "note": "scandi grey sofa, coffee table"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2",
+      "note": "beige couch and armchair"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1600121848594-d8644e57abab",
+      "note": "grey and white living set"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6",
+      "note": "white and brown living set"
+    }
+  ],
+  "kitchen": [
+    {
+      "url": "https://images.unsplash.com/photo-1556911220-bff31c812dba",
+      "note": "white kitchen, marble island"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1617228069096-4638a7ffc906",
+      "note": "bright kitchen island, large window"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1622372738946-62e02505feb3",
+      "note": "modern kitchen, wood cabinets"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1764526624453-db32c24eca55",
+      "note": "wooden cabinets kitchen with island"
+    }
+  ],
+  "bedroom": [
+    {
+      "url": "https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a",
+      "note": "sunlit bedroom with wall art"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1618221118493-9cfa1a1c00da",
+      "note": "blue wall bedroom, pendant light"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1615874959474-d609969a20ed",
+      "note": "white and grey bed linen"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1562438668-bcf0ca6578f0",
+      "note": "minimalist grey bed"
+    }
+  ]
+}

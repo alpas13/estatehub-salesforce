@@ -1,0 +1,127 @@
+@import "c/estateEmptyState";
+
+:host {
+  display: block;
+}
+
+.estate-kpi-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16.25rem, 1fr));
+  gap: var(--slds-g-spacing-5, 1.5rem);
+  max-width: 62.5rem;
+  margin: 0 0 var(--slds-g-spacing-6, 2rem);
+  padding: 0;
+  list-style: none;
+}
+
+/* :link/:visited lift the tile above the theme's a:link rule (0,2,2), which clears its background */
+.estate-kpi:link,
+.estate-kpi:visited {
+  display: block;
+  min-height: 2.75rem;
+  padding: var(--slds-g-spacing-6, 1.5rem);
+  background: var(--slds-g-color-surface-1, #ffffff);
+  border: 1px solid var(--estate-color-border-card, #e5e5e5);
+  border-radius: var(--slds-g-radius-border-4, 1rem);
+  text-decoration: none;
+  transition: box-shadow var(--estate-motion-fast, 140ms) ease-in-out;
+}
+
+.estate-kpi:hover {
+  box-shadow: var(--estate-elevation-2, 0 4px 12px rgba(24, 24, 24, 0.1));
+}
+
+.estate-kpi:focus-visible {
+  outline: 2px solid transparent;
+  box-shadow: var(--estate-focus-ring);
+}
+
+.estate-kpi--brand:link,
+.estate-kpi--brand:visited {
+  background: var(--estate-color-brand-1, #e6f2ef);
+  border-color: var(--estate-color-brand-2, #bfe0d8);
+}
+
+.estate-kpi__num {
+  display: block;
+  font-family: var(--estate-font-display, "Newsreader", Georgia, serif);
+  font-weight: 600;
+  font-size: 2.75rem;
+  line-height: 1.1;
+  color: var(--estate-color-text-1, #181818);
+}
+
+.estate-kpi__label {
+  display: block;
+  margin: var(--slds-g-spacing-1, 0.25rem) 0 var(--slds-g-spacing-2, 0.5rem);
+  font-size: 0.9375rem;
+  color: var(--estate-color-text-2, #5c5c5c);
+}
+
+.estate-kpi__more {
+  display: block;
+  font-size: 0.8125rem;
+  color: var(--estate-color-brand-base, #0d6e5d);
+}
+
+.estate-skeleton {
+  display: block;
+  height: 8.75rem;
+  border-radius: var(--slds-g-radius-border-4, 1rem);
+  background: var(--slds-g-color-surface-2, #f3f3f3);
+}
+
+.estate-quick-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.estate-quick-link:link,
+.estate-quick-link:visited {
+  --dxp-c-link-text-color: var(--estate-color-text-1, #181818);
+  --dxp-c-link-text-color-hover: var(--estate-color-text-1, #181818);
+  --dxp-c-link-text-decoration: none;
+  --dxp-c-link-text-decoration-hover: none;
+
+  flex: 1 1 13.75rem;
+  min-height: 2.75rem;
+  padding: 1.25rem;
+  background: var(--slds-g-color-surface-1, #ffffff);
+  border: 1px solid var(--estate-color-border-card, #e5e5e5);
+  border-radius: 0.75rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.estate-quick-link:hover {
+  box-shadow: var(--estate-elevation-2, 0 4px 12px rgba(24, 24, 24, 0.1));
+}
+
+/* Phones: one tile per row, number on the left, label and link on the right */
+@media (max-width: 599px) {
+  .estate-kpi-row {
+    grid-template-columns: 1fr;
+  }
+
+  .estate-kpi:link,
+  .estate-kpi:visited {
+    display: grid;
+    grid-template-columns: 3.75rem 1fr;
+    column-gap: var(--slds-g-spacing-5, 1.5rem);
+    align-items: center;
+  }
+
+  .estate-kpi__num {
+    grid-row: 1 / span 2;
+  }
+
+  .estate-kpi__label {
+    align-self: end;
+    margin: 0 0 var(--slds-g-spacing-2, 0.5rem);
+  }
+
+  .estate-kpi__more {
+    align-self: start;
+  }
+}

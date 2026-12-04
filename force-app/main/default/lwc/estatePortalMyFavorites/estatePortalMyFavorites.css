@@ -1,0 +1,12 @@
+@import "c/estateEmptyState";
+
+.estate-favorites {
+  display: flex;
+  flex-direction: column;
+  gap: var(--slds-g-spacing-4, 1rem);
+}
+
+/* The width limit belongs to the list rows, so the empty state centres on the page like on the other portal tabs */
+.estate-favorites c-estate-property-card {
+  max-width: 56.25rem;
+}

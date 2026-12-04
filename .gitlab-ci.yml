@@ -1,0 +1,67 @@
+# One pipeline per change: while a merge request is open, the merge request
+# pipeline replaces the branch pipeline.
+workflow:
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+    - if: '$CI_COMMIT_BRANCH && $CI_OPEN_MERGE_REQUESTS'
+      when: never
+    - if: '$CI_COMMIT_BRANCH'
+
+image: node:22
+
+stages: [validate, integration]
+
+variables:
+  SF_DISABLE_AUTOUPDATE: "true"
+  SF_DISABLE_TELEMETRY: "true"
+
+# --- Static checks / lint: no secrets needed -> any branch and MR ---
+validate:
+  stage: validate
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+    - if: '$CI_COMMIT_BRANCH'
+  script:
+    - npm ci                 # requires a committed package-lock.json
+    - npm run lint           # ESLint + Prettier + SLDS Linter
+    - npm run lint:mermaid   # Mermaid diagram validation
+    - npm run scan:security  # static security checks for Apex and metadata
+  # SLDS linter to be added with the site scaffold
+
+# --- Deploy + tests in an ephemeral scratch org. Needs protected variables,
+# --- which a merge request pipeline receives only when both the source and
+# --- the target branch are protected (see the branch protection rules). ---
+integration:scratch:
+  stage: integration
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+    - if: '$CI_COMMIT_BRANCH == "main"'   # post-merge run: the branch pipeline tested the source, not the merge result
+  script:
+    - npm ci
+    - npm install --global @salesforce/cli
+    - sf --version
+    #- sf org login jwt --client-id "$SF_CONSUMER_KEY" --jwt-key-file "$SF_JWT_KEY"
+    #  --username "$SF_HUB_USER" --set-default-dev-hub --alias DevHub
+    - sf org login sfdx-url --sfdx-url-file "$SFDX_AUTH_URL" --set-default-dev-hub --alias DevHub
+    - sf org create scratch -f config/project-scratch-def.json -a ci-scratch -y 1
+    # Staged deploy: the guest profile needs the Guest User License, which the
+    # org provisions together with the Experience site, so it must deploy after
+    # the site is published. The customer profile ships in stage 1 because the
+    # Network references it as the self-registration profile.
+    - mkdir -p /tmp/profiles-hold
+    - mv "force-app/main/default/profiles/EstateHub Profile.profile-meta.xml" /tmp/profiles-hold/
+    - sf project deploy start --target-org ci-scratch
+    - sf community publish --name "EstateHub" --target-org ci-scratch
+    - mv "/tmp/profiles-hold/EstateHub Profile.profile-meta.xml" force-app/main/default/profiles/
+    - sf project deploy start --target-org ci-scratch --source-dir "force-app/main/default/profiles/EstateHub Profile.profile-meta.xml"
+    - sf org assign permset --name EstateHub_User --target-org ci-scratch
+    - npm run test:unit      # Jest unit tests (placeholder for now)
+    - sf apex run test --target-org ci-scratch --code-coverage --result-format junit --output-dir ./test-results --wait 20
+  after_script:
+    # the same runner knows the alias locally; always runs -> scratch is never leaked
+    - sf org delete scratch --target-org ci-scratch --no-prompt || true
+  artifacts:
+    when: always
+    reports:
+      junit: test-results/*.xml
+    paths: [test-results/]

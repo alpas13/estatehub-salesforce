@@ -1,0 +1,12 @@
+{
+  "type" : "sfdc_cms__route",
+  "title" : "Property Detail",
+  "contentBody" : {
+    "activeViewId" : "Property_Detail",
+    "configurationTags" : [ ],
+    "pageAccess" : "UseParent",
+    "routeType" : "detail-Property__c",
+    "urlPrefix" : "property"
+  },
+  "urlName" : "property-detail"
+}

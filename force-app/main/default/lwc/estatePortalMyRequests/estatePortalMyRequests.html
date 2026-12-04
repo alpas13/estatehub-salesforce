@@ -1,0 +1,65 @@
+<template>
+  <section class="estate-requests">
+    <template if:true={rows.length}>
+      <table class="estate-table" data-testid="requests-table" role="table">
+        <caption class="slds-assistive-text">
+          My viewing requests
+        </caption>
+        <thead role="rowgroup">
+          <tr role="row">
+            <th scope="col" role="columnheader">Property</th>
+            <th scope="col" role="columnheader">Preferred date</th>
+            <th scope="col" role="columnheader">Submitted</th>
+            <th scope="col" role="columnheader">Status</th>
+          </tr>
+        </thead>
+        <tbody role="rowgroup">
+          <template for:each={rows} for:item="r">
+            <tr key={r.name} role="row">
+              <td role="cell" class="estate-table__property">
+                <a href={r.detailUrl}>{r.propertyTitle}</a>
+              </td>
+              <td role="cell" data-label="Preferred">
+                <lightning-formatted-date-time
+                  value={r.preferredDate}
+                  year="numeric"
+                  month="short"
+                  day="2-digit"
+                  hour="2-digit"
+                  minute="2-digit"
+                ></lightning-formatted-date-time>
+              </td>
+              <td role="cell" data-label="Submitted">
+                <lightning-formatted-date-time
+                  value={r.createdDate}
+                  year="numeric"
+                  month="short"
+                  day="2-digit"
+                ></lightning-formatted-date-time>
+              </td>
+              <td role="cell" class="estate-table__status">
+                <span class={r.statusClass}>{r.status}</span>
+              </td>
+            </tr>
+          </template>
+        </tbody>
+      </table>
+    </template>
+
+    <template if:true={isEmpty}>
+      <div class="estate-onboarding" data-testid="requests-empty">
+        <h2 class="estate-onboarding__title">No viewing requests yet</h2>
+        <p class="estate-onboarding__text">
+          Request a viewing from any listing and it will appear here.
+        </p>
+        <a class="estate-onboarding__cta" href="/properties"
+          >Browse properties</a
+        >
+      </div>
+    </template>
+
+    <template if:true={hasError}>
+      <c-estate-error-panel variant="error"></c-estate-error-panel>
+    </template>
+  </section>
+</template>

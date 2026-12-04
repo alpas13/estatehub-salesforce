@@ -1,0 +1,41 @@
+:root {
+  /* Brand ramp (no SLDS global hook exists -> --estate-*) */
+  --estate-color-brand-1: #e6f2ef;
+  --estate-color-brand-2: #bfe0d8;
+  --estate-color-brand-base: #0d6e5d;
+  --estate-color-brand-hover: #0a5849;
+  --estate-color-brand-active: #074438;
+  --estate-color-on-brand: #ffffff;
+  /* Text ramp (SLDS on-surface-* resolves inverted in this org) */
+  --estate-color-text-1: #181818;
+  --estate-color-text-2: #5c5c5c;
+  --estate-color-text-3: #747474;
+  /* Card and divider border (#e5e5e5 in the prototype; no SLDS hook carries this value) */
+  --estate-color-border-card: #e5e5e5;
+  --estate-color-surface-avatar: #eef0ef;
+  --estate-color-surface-placeholder: #eef0ef;
+  --estate-color-surface-chip: #eef0ef;
+  /* Featured accent */
+  --estate-color-featured-bg: #fbefd9;
+  --estate-color-featured-text: #7a4a10;
+  /* Elevation */
+  --estate-elevation-1: 0 1px 2px rgba(24, 24, 24, 0.06);
+  --estate-elevation-2: 0 4px 12px rgba(24, 24, 24, 0.1);
+  --estate-elevation-3: 0 8px 28px rgba(24, 24, 24, 0.14);
+  /* Fonts */
+  --estate-font-display: "Newsreader", Georgia, "Times New Roman", serif;
+  --estate-font-sans: "Public Sans", "Salesforce Sans", -apple-system, "Segoe UI", sans-serif;
+  /* Focus ring + motion */
+  --estate-focus-ring: 0 0 0 2px var(--slds-g-color-surface-1, #fff), 0 0 0 4px var(--estate-color-brand-base, #0d6e5d);
+  --estate-motion-fast: 140ms;
+  --estate-motion-base: 200ms;
+  /* Layout (fixed prototype values that don't map onto SLDS spacing scale) */
+  --estate-nav-gap: 1.75rem;
+    /* Success feedback */
+  --estate-color-success-bg: #e3f3e8;
+  --estate-color-success-border: #2e844a;
+  --estate-color-success-text: #215c33;
+  /* Status badges — info (no SLDS hook carries these values) */
+  --estate-color-info-bg: #e3effb;
+  --estate-color-info-text: #0b5cab;
+}

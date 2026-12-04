@@ -1,0 +1,28 @@
+.estate-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+  gap: var(--slds-g-spacing-5, 1.5rem);
+}
+
+.estate-list__more {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.estate-list__load-more {
+  min-height: 44px; /* touch target */
+  padding: 12px 28px;
+  border: 1px solid var(--slds-g-color-border-1, #c9c9c9);
+  border-radius: var(--slds-g-radius-border-2, 0.25rem);
+  background: var(--slds-g-color-surface-container-1, #ffffff);
+  color: var(--estate-color-text-1, #181818);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.estate-list__load-more:focus-visible {
+  outline: 2px solid transparent;
+  box-shadow: var(--estate-focus-ring);
+}

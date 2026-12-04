@@ -1,0 +1,28 @@
+<template>
+  <div class="estate-map">
+    <template if:true={hasCoordinates}>
+      <lightning-map
+        map-markers={mapMarkers}
+        zoom-level="14"
+        data-testid="property-map"
+      ></lightning-map>
+      <p class="estate-map__attribution">
+        <a
+          href="https://www.openstreetmap.org/copyright"
+          target="_blank"
+          rel="noopener"
+          >Location data © OpenStreetMap contributors</a
+        >
+      </p>
+    </template>
+    <template if:false={hasCoordinates}>
+      <div class="estate-map__fallback" data-testid="map-fallback">
+        <lightning-icon
+          icon-name="utility:location"
+          size="small"
+        ></lightning-icon>
+        <p class="estate-map__address">{addressText}</p>
+      </div>
+    </template>
+  </div>
+</template>

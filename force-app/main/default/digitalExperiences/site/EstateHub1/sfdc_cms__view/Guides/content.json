@@ -1,0 +1,70 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "Guides",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"c68fc1af-df05-4e70-9706-78e092b51e6e\",\"columns\":[{\"UUID\":\"5f4b833c-c00c-482c-966c-c37072985c0e\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "pageSize" : 9,
+                "title" : "Buyer's guides"
+              },
+              "definition" : "c:estateGuideList",
+              "id" : "de6129b1-5a64-46e2-9eee-1a50a1814318",
+              "type" : "component"
+            } ],
+            "id" : "5f4b833c-c00c-482c-966c-c37072985c0e",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "c68fc1af-df05-4e70-9706-78e092b51e6e",
+          "type" : "component"
+        } ],
+        "id" : "1c08c516-0a94-4919-bed3-57a3950fa034",
+        "name" : "content",
+        "title" : "Content",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "customHeadTags" : "",
+            "description" : "",
+            "pageTitle" : "Guides",
+            "recordId" : "{!recordId}"
+          },
+          "definition" : "community_builder:seoAssistant",
+          "id" : "eccd7246-f1db-44fe-ad1a-60415a7c269c",
+          "type" : "component"
+        } ],
+        "id" : "b1ae5238-2d44-45aa-a411-e046a8b54e25",
+        "name" : "sfdcHiddenRegion",
+        "title" : "sfdcHiddenRegion",
+        "type" : "region"
+      } ],
+      "definition" : "community_layout:sldsFlexibleLayout",
+      "id" : "f9feddf6-e8bb-416e-ad4e-780289ff5377",
+      "type" : "component"
+    },
+    "dataProviders" : [ ],
+    "themeLayoutType" : "MArqDfXAqd3W7l3QEcSj3xQf2w4rtK",
+    "viewType" : "custom-guides"
+  },
+  "urlName" : "guides"
+}

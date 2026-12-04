@@ -1,0 +1,65 @@
+<template>
+  <div class="estate-catalog">
+    <c-estate-property-search-bar
+      class="estate-catalog__sidebar"
+      filters={filters}
+      onfilterschange={handleFiltersChange}
+    ></c-estate-property-search-bar>
+    <section class="estate-catalog__results">
+      <h1 class="estate-catalog__title">{heading}</h1>
+      <button
+        type="button"
+        class="estate-catalog__filters-toggle"
+        data-testid="filters-open"
+        aria-haspopup="dialog"
+        onclick={openFilters}
+      >
+        {filtersButtonLabel}
+      </button>
+      <dialog
+        class="estate-catalog__drawer"
+        aria-label="Filters"
+        onclick={handleDrawerClick}
+        onclose={handleDrawerClose}
+      >
+        <button
+          type="button"
+          class="estate-catalog__drawer-close"
+          aria-label="Close filters"
+          onclick={closeFilters}
+        >
+          <span aria-hidden="true">✕</span>
+        </button>
+        <c-estate-property-search-bar
+          variant="sheet"
+          filters={draftFilters}
+          onfilterschange={handleDraftChange}
+        ></c-estate-property-search-bar>
+        <div class="estate-catalog__drawer-footer">
+          <button
+            type="button"
+            class="estate-catalog__apply"
+            data-testid="filters-apply"
+            onclick={applyFilters}
+          >
+            Apply
+          </button>
+        </div>
+      </dialog>
+      <h2 class="slds-assistive-text">Results</h2>
+      <c-estate-results-header
+        status={status}
+        total-count={totalCount}
+        filters={filters}
+        onfilterremove={handleFilterRemove}
+        onfiltersreset={handleFiltersReset}
+      ></c-estate-results-header>
+      <c-estate-property-list
+        onresultschange={handleResultsChange}
+        filters={filters}
+        page-size={pageSize}
+        onfiltersreset={handleFiltersReset}
+      ></c-estate-property-list>
+    </section>
+  </div>
+</template>

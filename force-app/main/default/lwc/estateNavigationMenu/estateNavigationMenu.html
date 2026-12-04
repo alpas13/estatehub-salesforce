@@ -1,0 +1,17 @@
+<template>
+  <nav aria-label="Main">
+    <ul class={listClass}>
+      <template for:each={decoratedItems} for:item="item">
+        <li key={item.label}>
+          <a
+            href={item.target}
+            class={item.cssClass}
+            aria-current={item.ariaCurrent}
+            data-testid="nav-item"
+            >{item.label}</a
+          >
+        </li>
+      </template>
+    </ul>
+  </nav>
+</template>

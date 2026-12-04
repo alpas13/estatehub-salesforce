@@ -1,0 +1,49 @@
+<template>
+  <article
+    class={cardClass}
+    data-testid="property-card"
+    data-slug={property.slug}
+  >
+    <a href={detailUrl} class="estate-card__link">
+      <div class="estate-card__media estate-media-placeholder">
+        <template if:true={showImage}>
+          <img
+            class="estate-card__image"
+            src={coverUrl}
+            alt={coverAltText}
+            loading="lazy"
+            onerror={handleImageError}
+          />
+        </template>
+        <template if:true={showBadge}>
+          <span class="estate-card__badge">Featured</span>
+        </template>
+      </div>
+      <div class="estate-card__body">
+        <p class="estate-card__price">
+          <lightning-formatted-number
+            value={property.price}
+            format-style="currency"
+            currency-code={property.currencyIso}
+            maximum-fraction-digits="0"
+          ></lightning-formatted-number>
+          <template if:true={isRent}>
+            <span class="estate-card__price-unit" aria-hidden="true">/ mo</span>
+            <span class="slds-assistive-text">per month</span>
+          </template>
+        </p>
+        <h3 class="estate-card__title">{property.title}</h3>
+        <p class="estate-card__meta">{metaLine}</p>
+        <p class="estate-card__city">{property.city}</p>
+      </div>
+    </a>
+    <template if:true={showFavorite}>
+      <c-estate-favorite-button
+        class="estate-card__favorite"
+        property-id={property.id}
+        initial-state={favoriteState}
+        variant={favoriteVariant}
+      ></c-estate-favorite-button>
+    </template>
+  </article>
+</template>

@@ -1,0 +1,94 @@
+<template>
+  <section
+    class="estate-oform"
+    data-testid="offer-form"
+    role="form"
+    aria-labelledby="of-title"
+  >
+    <h2 id="of-title" class="estate-oform__title">Make an offer</h2>
+    <template if:true={propertySummary}>
+      <p class="estate-oform__subtitle">{propertySummary}</p>
+    </template>
+
+    <template if:false={canSubmitOffers}>
+      <p class="estate-oform__gate" data-testid="offer-gate" tabindex="-1">
+        Log in to make an offer.
+      </p>
+    </template>
+
+    <template if:true={submitted}>
+      <p
+        class="estate-oform__done"
+        data-testid="offer-confirmation"
+        role="status"
+        tabindex="-1"
+      >
+        <span class="estate-oform__check" aria-hidden="true">✓</span>
+        {confirmation}
+      </p>
+    </template>
+
+    <template if:true={formVisible}>
+      <template if:true={summaryError}>
+        <p class="estate-oform__summary" role="alert" data-testid="of-summary">
+          {summaryError}
+        </p>
+      </template>
+
+      <div class="estate-oform__field">
+        <label for="of-amount"
+          >Offer amount (€)
+          <abbr title="required" aria-hidden="true">*</abbr></label
+        >
+        <input
+          id="of-amount"
+          data-testid="offer-amount"
+          type="number"
+          min="1"
+          step="any"
+          inputmode="decimal"
+          value={amount}
+          aria-required="true"
+          aria-describedby="of-amount-err"
+          onchange={handleChange}
+          data-field="amount"
+        />
+        <template if:true={amountError}>
+          <span id="of-amount-err" class="estate-oform__error" role="alert">
+            {amountError}
+          </span>
+        </template>
+      </div>
+
+      <div class="estate-oform__field">
+        <label for="of-message">Message</label>
+        <textarea
+          id="of-message"
+          data-testid="offer-message"
+          maxlength="1000"
+          onchange={handleChange}
+          data-field="message"
+        ></textarea>
+      </div>
+
+      <div class="estate-oform__actions">
+        <button
+          class="estate-oform__submit"
+          type="button"
+          data-testid="offer-submit"
+          disabled={isSubmitting}
+          onclick={handleSubmit}
+        >
+          {submitLabel}
+        </button>
+        <button
+          class="estate-oform__cancel"
+          type="button"
+          onclick={handleCancel}
+        >
+          Cancel
+        </button>
+      </div>
+    </template>
+  </section>
+</template>

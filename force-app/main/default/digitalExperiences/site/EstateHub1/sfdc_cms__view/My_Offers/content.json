@@ -1,0 +1,76 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "My Offers",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "dxpStyle" : { },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"957a9487-ffd1-4c77-94bc-1b45951dfa89\",\"columns\":[{\"UUID\":\"8d25eecb-eab2-42c6-be81-27cf1169549d\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : { },
+              "definition" : "c:estatePortalNav",
+              "id" : "89559023-b918-4f54-8941-90486765020a",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "dxpStyle" : { }
+              },
+              "definition" : "c:estatePortalMyOffers",
+              "id" : "7a7b51e4-bed9-47ba-878e-beab510cc999",
+              "type" : "component"
+            } ],
+            "id" : "8d25eecb-eab2-42c6-be81-27cf1169549d",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "957a9487-ffd1-4c77-94bc-1b45951dfa89",
+          "type" : "component"
+        } ],
+        "id" : "07769839-8421-4ab4-a55c-d12676395aea",
+        "name" : "content",
+        "title" : "Content",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "customHeadTags" : "",
+            "description" : "",
+            "dxpStyle" : { },
+            "pageTitle" : "My Offers",
+            "recordId" : "{!recordId}"
+          },
+          "definition" : "community_builder:seoAssistant",
+          "id" : "9edd1e1b-9ee6-4aaf-bdae-058499eda587",
+          "type" : "component"
+        } ],
+        "id" : "a87ced79-a85a-43fb-9315-4ae567737618",
+        "name" : "sfdcHiddenRegion",
+        "title" : "sfdcHiddenRegion",
+        "type" : "region"
+      } ],
+      "definition" : "community_layout:sldsFlexibleLayout",
+      "id" : "a9dbf2dd-4b5b-412e-9696-8a27d8165ef0",
+      "type" : "component"
+    },
+    "dataProviders" : [ ],
+    "themeLayoutType" : "MArqDfXAqd3W7l3QEcSj3xQf2w4rtK",
+    "viewType" : "custom-offers"
+  },
+  "urlName" : "my-offers"
+}

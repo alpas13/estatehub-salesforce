@@ -1,0 +1,153 @@
+<template>
+  <section
+    class="estate-vform"
+    data-testid="viewing-form"
+    role="form"
+    aria-labelledby="vf-title"
+  >
+    <h2 id="vf-title" class="estate-vform__title">Request a viewing</h2>
+    <template if:true={propertySummary}>
+      <p class="estate-vform__subtitle">{propertySummary}</p>
+    </template>
+
+    <!-- Summary error region: announced immediately on submit failure -->
+    <template if:true={summaryError}>
+      <p class="estate-vform__summary" role="alert" data-testid="vf-summary">
+        {summaryError}
+      </p>
+    </template>
+
+    <div class="estate-vform__grid">
+      <div class="estate-vform__field">
+        <label for="vf-firstname"
+          >First name <abbr title="required" aria-hidden="true">*</abbr></label
+        >
+        <input
+          id="vf-firstname"
+          data-testid="vf-firstname"
+          type="text"
+          value={firstName}
+          aria-required="true"
+          maxlength="80"
+          onchange={handleChange}
+          data-field="firstName"
+        />
+      </div>
+
+      <div class="estate-vform__field">
+        <label for="vf-lastname"
+          >Last name <abbr title="required" aria-hidden="true">*</abbr></label
+        >
+        <input
+          id="vf-lastname"
+          data-testid="vf-lastname"
+          type="text"
+          value={lastName}
+          aria-required="true"
+          maxlength="80"
+          onchange={handleChange}
+          data-field="lastName"
+        />
+      </div>
+
+      <div class="estate-vform__field">
+        <label for="vf-email"
+          >Email <abbr title="required" aria-hidden="true">*</abbr></label
+        >
+        <input
+          id="vf-email"
+          data-testid="vf-email"
+          type="email"
+          value={email}
+          aria-required="true"
+          maxlength="120"
+          aria-describedby="vf-email-err"
+          onchange={handleChange}
+          data-field="email"
+        />
+        <template if:true={errors.email}>
+          <span
+            id="vf-email-err"
+            class="estate-vform__error"
+            data-testid="vf-email-err"
+            >{errors.email}</span
+          >
+        </template>
+      </div>
+
+      <div class="estate-vform__field">
+        <label for="vf-phone">Phone</label>
+        <input
+          id="vf-phone"
+          data-testid="vf-phone"
+          type="tel"
+          value={phone}
+          maxlength="40"
+          onchange={handleChange}
+          data-field="phone"
+        />
+      </div>
+
+      <div class="estate-vform__field">
+        <label for="vf-date">Preferred date</label>
+        <input
+          id="vf-date"
+          data-testid="vf-date"
+          type="datetime-local"
+          value={preferredDate}
+          onchange={handleChange}
+          data-field="preferredDate"
+        />
+      </div>
+    </div>
+
+    <div class="estate-vform__field estate-vform__field--full">
+      <label for="vf-message">Message</label>
+      <textarea
+        id="vf-message"
+        data-testid="vf-message"
+        maxlength="2000"
+        onchange={handleChange}
+        data-field="message"
+      ></textarea>
+    </div>
+
+    <!-- Spam trap: hidden from humans and out of the tab order.
+         Automated submitters fill it in; a non-empty value marks the request. -->
+    <div class="estate-vform__trap" aria-hidden="true">
+      <label for="vf-company">Company (leave blank)</label>
+      <input
+        id="vf-company"
+        data-testid="vf-hp"
+        type="text"
+        tabindex="-1"
+        autocomplete="off"
+        value={honeypot}
+        onchange={handleChange}
+        data-field="honeypot"
+      />
+    </div>
+
+    <div class="estate-vform__actions">
+      <button
+        class="estate-vform__submit"
+        data-testid="vf-submit"
+        onclick={handleSubmit}
+        disabled={submitDisabled}
+        aria-busy={isSubmitting}
+      >
+        {submitLabel}
+      </button>
+      <!-- Cancel lets the host collapse the form and return focus to the CTA
+           that opened it. Present in both layouts. -->
+      <button
+        type="button"
+        class="estate-vform__cancel"
+        data-testid="vf-cancel"
+        onclick={handleCancel}
+      >
+        Cancel
+      </button>
+    </div>
+  </section>
+</template>

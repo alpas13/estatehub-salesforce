@@ -1,0 +1,17 @@
+<template>
+  <section class="estate-hero">
+    <h1 class="estate-hero__title">{headline}</h1>
+    <p class="estate-hero__subtitle">{subheadline}</p>
+    <form class="estate-hero__search" role="search" onsubmit={handleSubmit}>
+      <label class="slds-assistive-text" for="q">Search</label>
+      <input
+        id="q"
+        type="search"
+        data-testid="hero-search-input"
+        placeholder={placeholder}
+        oninput={handleInput}
+      />
+      <button type="submit" data-testid="hero-search-submit">{ctaLabel}</button>
+    </form>
+  </section>
+</template>

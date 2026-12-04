@@ -1,0 +1,126 @@
+<template>
+  <aside class={panelClass} aria-labelledby="filters-title">
+    <h2 id="filters-title" class="estate-filters__title">Filters</h2>
+    <fieldset>
+      <legend id="deal-legend">Deal type</legend>
+      <select
+        name="dealType"
+        aria-labelledby="deal-legend"
+        data-field="dealType"
+        data-testid="filter-dealtype"
+        onchange={handleChange}
+      >
+        <option value="">Any</option>
+        <template for:each={dealOptions} for:item="o">
+          <option key={o.value} value={o.value} selected={o.selected}>
+            {o.label}
+          </option>
+        </template>
+      </select>
+    </fieldset>
+
+    <fieldset>
+      <legend id="type-legend">Property type</legend>
+      <select
+        name="propertyType"
+        aria-labelledby="type-legend"
+        data-field="propertyType"
+        data-testid="filter-type"
+        onchange={handleChange}
+      >
+        <option value="">Any</option>
+        <template for:each={typeOptions} for:item="o">
+          <option key={o.value} value={o.value} selected={o.selected}>
+            {o.label}
+          </option>
+        </template>
+      </select>
+    </fieldset>
+
+    <fieldset>
+      <legend id="city-legend">City</legend>
+      <select
+        name="city"
+        aria-labelledby="city-legend"
+        data-field="city"
+        data-testid="filter-city"
+        onchange={handleChange}
+      >
+        <option value="">Any</option>
+        <template for:each={cityOptions} for:item="o">
+          <option key={o.value} value={o.value} selected={o.selected}>
+            {o.label}
+          </option>
+        </template>
+      </select>
+    </fieldset>
+
+    <fieldset>
+      <legend>Price range</legend>
+      <div class="estate-filters__row">
+        <div class="estate-filters__field">
+          <label for="pmin" class="slds-assistive-text">Min</label>
+          <input
+            id="pmin"
+            name="priceMin"
+            type="number"
+            min="0"
+            placeholder="Min"
+            data-field="priceMin"
+            data-testid="filter-price-min"
+            value={priceMinValue}
+            onchange={handleChange}
+          />
+        </div>
+        <div class="estate-filters__field">
+          <label for="pmax" class="slds-assistive-text">Max</label>
+          <input
+            id="pmax"
+            name="priceMax"
+            type="number"
+            min="0"
+            placeholder="Max"
+            data-field="priceMax"
+            data-testid="filter-price-max"
+            value={priceMaxValue}
+            onchange={handleChange}
+          />
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend aria-labelledby="beds-legend">Bedrooms</legend>
+      <select
+        name="bedrooms"
+        aria-labelledby="beds-legend"
+        data-field="bedrooms"
+        data-testid="filter-bedrooms"
+        onchange={handleChange}
+      >
+        <option value="">Any</option>
+        <template for:each={bedroomOptions} for:item="o">
+          <option key={o.value} value={o.value} selected={o.selected}>
+            {o.label}
+          </option>
+        </template>
+      </select>
+    </fieldset>
+
+    <fieldset>
+      <legend>Area m²</legend>
+      <label for="area" class="slds-assistive-text">Minimum area in m²</label>
+      <input
+        id="area"
+        name="areaMin"
+        type="number"
+        min="0"
+        placeholder="Min"
+        data-field="areaMin"
+        data-testid="filter-area"
+        value={areaMinValue}
+        onchange={handleChange}
+      />
+    </fieldset>
+  </aside>
+</template>

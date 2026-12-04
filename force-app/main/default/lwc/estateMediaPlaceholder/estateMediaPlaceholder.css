@@ -1,0 +1,10 @@
+/* Striped surface shown under a photo while it loads or when it is unavailable */
+.estate-media-placeholder {
+  background: repeating-linear-gradient(
+    45deg,
+    #eef1f0,
+    #eef1f0 12px,
+    #e6ebe9 12px,
+    #e6ebe9 24px
+  );
+}

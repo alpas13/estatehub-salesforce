@@ -1,0 +1,12 @@
+{
+  "type" : "sfdc_cms__route",
+  "title" : "Guide Detail",
+  "contentBody" : {
+    "activeViewId" : "guideDetail",
+    "configurationTags" : [ ],
+    "pageAccess" : "UseParent",
+    "routeType" : "managed-content-EstateHub_Guide",
+    "urlPrefix" : "guides"
+  },
+  "urlName" : "guide-detail"
+}

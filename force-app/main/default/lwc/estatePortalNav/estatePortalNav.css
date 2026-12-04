@@ -1,0 +1,42 @@
+.estate-portal-nav__title {
+  margin: 0 0 16px;
+  font-family: var(--estate-font-display, "Newsreader", Georgia, serif);
+  font-size: 32px;
+  font-weight: 600;
+  color: var(--estate-color-text-1, #181818);
+}
+
+.estate-portal-nav__tabs {
+  display: flex;
+  gap: 24px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--estate-color-border-card, #e5e5e5);
+  overflow-x: auto;
+  white-space: nowrap;
+  scrollbar-width: none;
+}
+
+.estate-portal-nav__tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.estate-portal-nav__tab {
+  font-family: var(--estate-font-sans, sans-serif);
+  font-size: 14px;
+  --dxp-c-link-text-color: var(--estate-color-text-3, #747474);
+  --dxp-c-link-text-color-hover: var(--estate-color-text-1, #181818);
+  --dxp-c-link-text-decoration: none;
+  --dxp-c-link-text-decoration-hover: none;
+}
+
+.estate-portal-nav__tab[aria-current="page"] {
+  font-weight: 600;
+  --dxp-c-link-text-color: var(--estate-color-brand-base, #0d6e5d);
+  --dxp-c-link-text-color-hover: var(--estate-color-brand-base, #0d6e5d);
+}
+
+.estate-portal-nav__tab:focus-visible {
+  outline: 2px solid transparent;
+  box-shadow: var(--estate-focus-ring);
+  border-radius: var(--slds-g-radius-border-2, 0.25rem);
+}

@@ -1,0 +1,72 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "Property Detail",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "dxpStyle" : { },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"2078c2a2-24ca-444a-9a2f-1c2524f3d0eb\",\"columns\":[{\"UUID\":\"5f7b6740-cf0e-4916-bd33-ef4c93d0cdbe\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "dxpStyle" : { },
+                "slug" : "{!urlName}"
+              },
+              "definition" : "c:estatePropertyDetail",
+              "id" : "28f3f3c2-1755-4f57-b43a-ddab7243e046",
+              "type" : "component"
+            } ],
+            "id" : "5f7b6740-cf0e-4916-bd33-ef4c93d0cdbe",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "2078c2a2-24ca-444a-9a2f-1c2524f3d0eb",
+          "type" : "component"
+        } ],
+        "id" : "3b27efd2-dec3-4c19-ad04-3f50a1bc6ff9",
+        "name" : "content",
+        "title" : "Content",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "customHeadTags" : "",
+            "description" : "",
+            "dxpStyle" : { },
+            "pageTitle" : "{!Record._Object}: {!Record._Title}",
+            "recordId" : "{!recordId}"
+          },
+          "definition" : "community_builder:seoAssistant",
+          "id" : "0bbbd926-4fdc-4ed1-8ffd-911603d0cbc1",
+          "type" : "component"
+        } ],
+        "id" : "9e58c3ad-a81e-4fb7-a5bb-3fa5a6f487e2",
+        "name" : "sfdcHiddenRegion",
+        "title" : "sfdcHiddenRegion",
+        "type" : "region"
+      } ],
+      "definition" : "community_layout:sldsFlexibleLayout",
+      "id" : "e0050b05-7625-4350-8080-0a2c05631461",
+      "type" : "component"
+    },
+    "dataProviders" : [ ],
+    "themeLayoutType" : "MArqDfXAqd3W7l3QEcSj3xQf2w4rtK",
+    "viewType" : "detail-Property__c"
+  },
+  "urlName" : "property-detail"
+}

@@ -1,0 +1,6 @@
+{
+  "apiName" : "My_Favorites__c",
+  "type" : "sfdc_cms__route",
+  "parentId" : "sfdc_cms__route/Portal_Home__c",
+  "path" : "routes"
+}

@@ -1,0 +1,108 @@
+/* One pattern for every state: a centred block with icon, heading, hint and one action */
+.estate-error {
+  max-width: 33.75rem;
+  margin: 0 auto;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  border: 1px solid var(--estate-color-border-card, #e5e5e5);
+  border-radius: var(--slds-g-radius-border-4, 1rem);
+  background: var(--slds-g-color-surface-1, #ffffff);
+  font-family: var(--estate-font-sans, 'Public Sans', -apple-system, 'Segoe UI', sans-serif);
+}
+
+.estate-error[data-variant="empty"] {
+  background: var(--slds-g-color-surface-2, #f3f3f3);
+}
+
+.estate-error__icon {
+  margin-bottom: 1rem;
+}
+
+.estate-error__heading {
+  margin: 0 0 0.5rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--estate-color-text-1, #181818);
+}
+
+.estate-error[data-variant="notFound"] .estate-error__heading {
+  font-family: var(--estate-font-display, 'Newsreader', Georgia, serif);
+  font-size: 3rem;
+  line-height: 1.1;
+}
+
+.estate-error__message {
+  margin: 0;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--estate-color-text-3, #747474);
+}
+
+/* :link/:visited lift the link above the theme's a:link rule (0,2,2) */
+.estate-error__action,
+.estate-error__action:link,
+.estate-error__action:visited {
+  --dxp-c-link-text-color: var(--estate-color-on-brand, #ffffff);
+  --dxp-c-link-text-color-hover: var(--estate-color-on-brand, #ffffff);
+  --dxp-c-link-text-decoration: none;
+  --dxp-c-link-text-decoration-hover: none;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  margin-top: 1.5rem;
+  padding: 0 1.5rem;
+  font-family: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--estate-color-on-brand, #ffffff);
+  background: var(--estate-color-brand-base, #0d6e5d);
+  border: 1px solid var(--estate-color-brand-base, #0d6e5d);
+  border-radius: var(--slds-g-radius-border-2, 0.25rem);
+  cursor: pointer;
+}
+
+.estate-error__action:hover {
+  background: var(--estate-color-brand-hover, #0a5849);
+}
+
+/* Empty states ask for a lighter, secondary action */
+.estate-error[data-variant="empty"] .estate-error__action {
+  --dxp-c-link-text-color: var(--estate-color-text-1, #181818);
+  --dxp-c-link-text-color-hover: var(--estate-color-text-1, #181818);
+  color: var(--estate-color-text-1, #181818);
+  background: var(--slds-g-color-surface-1, #ffffff);
+  border-color: var(--slds-g-color-border-1, #c9c9c9);
+}
+
+.estate-error__action:focus-visible {
+  outline: 2px solid transparent;
+  box-shadow: var(--estate-focus-ring, 0 0 0 2px #fff, 0 0 0 4px #0d6e5d);
+}
+
+/* Compact strip for tight spots such as the gallery or the featured row */
+.estate-error--compact {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  max-width: none;
+  margin: 0;
+  padding: 1rem 1.5rem;
+  text-align: left;
+  border-radius: var(--slds-g-radius-border-2, 0.25rem);
+}
+
+.estate-error--compact .estate-error__icon {
+  flex-shrink: 0;
+  margin: 2px 0 0;
+}
+
+.estate-error--compact .estate-error__message {
+  font-size: 1rem;
+  color: var(--estate-color-text-1, #181818);
+}
+
+.estate-error--compact .estate-error__action {
+  margin-top: 0.75rem;
+}

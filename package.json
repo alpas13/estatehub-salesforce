@@ -1,0 +1,25 @@
+{
+  "name": "estate-hub",
+  "private": true,
+  "scripts": {
+    "org:init": "scripts/orgInit.sh",
+    "lint": "eslint \"force-app/**/lwc/**/*.js\" && prettier --check \"**/*.{cls,trigger,js,json,md}\" && slds-linter lint --config-eslint eslint.config.mjs",
+    "lint:fix": "prettier --write \"**/*.{cls,trigger,js,json,md}\"",
+    "lint:mermaid": "echo \"mermaid lint: not configured yet\" && exit 0",
+    "scan:security": "node scripts/security-scan.mjs",
+    "test:unit": "sfdx-lwc-jest",
+    "prepare": "husky",
+    "cms:seed": "node scripts/setup/importCmsContent.mjs",
+    "ai:credential": "node scripts/setup/setExternalCredential.mjs"
+  },
+  "devDependencies": {
+    "@salesforce-ux/slds-linter": "^1.2.1",
+    "@salesforce/eslint-config-lwc": "^4.1.2",
+    "@salesforce/eslint-plugin-aura": "^3.0.0",
+    "@salesforce/sfdx-lwc-jest": "^7.9.0",
+    "eslint-plugin-jest": "^29.16.1",
+    "husky": "^9.1.7",
+    "prettier": "^3.9.6",
+    "prettier-plugin-apex": "^2.3.0"
+  }
+}

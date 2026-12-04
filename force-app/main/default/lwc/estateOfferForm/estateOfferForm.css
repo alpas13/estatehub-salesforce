@@ -1,0 +1,172 @@
+.estate-oform {
+  padding: var(--slds-g-spacing-5, 1.5rem);
+  border: 1px solid var(--estate-color-border-card, #e5e5e5);
+  border-radius: var(--slds-g-radius-border-4, 1rem);
+  background: var(--slds-g-color-surface-container-1, #ffffff);
+  font-family: var(
+    --estate-font-sans,
+    'Public Sans',
+    'Salesforce Sans',
+    -apple-system,
+    'Segoe UI',
+    sans-serif
+  );
+}
+
+.estate-oform__title {
+  margin: 0 0 var(--slds-g-spacing-1, 0.25rem);
+  font-family: var(--estate-font-display, 'Newsreader', Georgia, serif);
+  font-size: var(--slds-g-font-scale-6, 1.5rem);
+  font-weight: 600;
+  color: var(--estate-color-text-1, #181818);
+}
+
+.estate-oform__subtitle {
+  margin: 0 0 var(--slds-g-spacing-5, 1.5rem);
+  font-size: var(--slds-g-font-scale-1, 0.875rem);
+  color: var(--estate-color-text-3, #747474);
+}
+
+.estate-oform__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--slds-g-spacing-4, 1rem);
+}
+
+.estate-oform__field--full {
+  margin-top: var(--slds-g-spacing-4, 1rem);
+}
+
+/* Stacked fields outside the grid still need the gap between them */
+.estate-oform__field + .estate-oform__field {
+  margin-top: var(--slds-g-spacing-4, 1rem);
+}
+
+.estate-oform__field label {
+  display: block;
+  margin-bottom: var(--slds-g-spacing-2, 0.5rem);
+  font-size: var(--slds-g-font-scale-1, 0.875rem);
+  font-weight: 600;
+  color: var(--estate-color-text-1, #181818);
+}
+
+.estate-oform__field input,
+.estate-oform__field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 2.75rem; /* >= 44px touch target */
+  padding: var(--slds-g-spacing-3, 0.75rem);
+  font-family: inherit;
+  font-size: var(--slds-g-font-scale-2, 1rem);
+  color: var(--estate-color-text-1, #181818);
+  border: 1px solid var(--slds-g-color-border-2, #747474);
+  border-radius: var(--slds-g-radius-border-2, 0.25rem);
+}
+
+.estate-oform__field textarea {
+  min-height: 5rem;
+  resize: vertical;
+}
+
+.estate-oform__field input:focus-visible,
+.estate-oform__field textarea:focus-visible,
+.estate-oform__submit:focus-visible,
+.estate-oform__cancel:focus-visible {
+  outline: 2px solid transparent;
+  box-shadow: var(--estate-focus-ring, 0 0 0 2px #fff, 0 0 0 4px #0d6e5d);
+}
+
+.estate-oform__error,
+.estate-oform__summary {
+  display: block;
+  margin-top: var(--slds-g-spacing-1, 0.25rem);
+  font-size: var(--slds-g-font-scale-1, 0.875rem);
+  color: var(--slds-g-color-error-1, #ba0517);
+}
+
+.estate-oform__summary {
+  margin: 0 0 var(--slds-g-spacing-4, 1rem);
+  font-weight: 600;
+}
+
+.estate-oform__actions {
+  display: flex;
+  gap: var(--slds-g-spacing-3, 0.75rem);
+  align-items: center;
+  margin-top: var(--slds-g-spacing-5, 1.5rem);
+}
+
+.estate-oform__submit,
+.estate-oform__cancel {
+  min-height: 2.75rem;
+  padding: 0 var(--slds-g-spacing-5, 1.5rem);
+  font-family: inherit;
+  font-size: var(--slds-g-font-scale-2, 1rem);
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: var(--slds-g-radius-border-2, 0.25rem);
+}
+
+.estate-oform__submit {
+  color: var(--estate-color-on-brand, #ffffff);
+  background: var(--estate-color-brand-base, #0d6e5d);
+  border: none;
+}
+
+.estate-oform__submit[disabled] {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.estate-oform__cancel {
+  color: var(--estate-color-text-1, #181818);
+  background: var(--slds-g-color-surface-1, #ffffff);
+  border: 1px solid var(--slds-g-color-border-1, #c9c9c9);
+}
+
+/* Removed visually and from flow, but NOT display:none — the field must stay
+   present in the DOM for automated submitters to find it. */
+.estate-oform__trap {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+@media (max-width: 48rem) {
+  .estate-oform__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.estate-oform {
+  scroll-margin-top: 6rem; /* clears the sticky site header */
+}
+
+.estate-oform__done {
+  display: flex;
+  gap: var(--slds-g-spacing-2, 0.5rem);
+  margin: 0;
+  padding: var(--slds-g-spacing-4, 1rem) var(--slds-g-spacing-5, 1.5rem);
+  border: 1px solid var(--estate-color-success-border, #2e844a);
+  border-radius: var(--slds-g-radius-border-2, 0.25rem);
+  background: var(--estate-color-success-bg, #e3f3e8);
+  font-size: var(--slds-g-font-scale-1, 0.875rem);
+  font-weight: 600;
+  color: var(--estate-color-success-text, #215c33);
+}
+
+.estate-oform__gate {
+  margin: 0;
+  font-size: var(--slds-g-font-scale-1, 0.875rem);
+  color: var(--estate-color-text-3, #747474);
+}
+
+/* Phones: full-width buttons, the primary action on top */
+@media (max-width: 599px) {
+  .estate-oform__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

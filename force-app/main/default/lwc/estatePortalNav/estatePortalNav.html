@@ -1,0 +1,16 @@
+<template>
+  <div class="estate-portal-nav">
+    <h1 class="estate-portal-nav__title">{heading}</h1>
+    <nav class="estate-portal-nav__tabs" aria-label="Account">
+      <template for:each={tabs} for:item="tab">
+        <a
+          key={tab.page}
+          class="estate-portal-nav__tab"
+          href={tab.url}
+          aria-current={tab.current}
+          >{tab.label}</a
+        >
+      </template>
+    </nav>
+  </div>
+</template>

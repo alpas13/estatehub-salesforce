@@ -1,0 +1,12 @@
+{
+  "type" : "sfdc_cms__route",
+  "title" : "My Requests",
+  "contentBody" : {
+    "activeViewId" : "My_Requests",
+    "configurationTags" : [ ],
+    "pageAccess" : "RequiresLogin",
+    "routeType" : "custom-requests",
+    "urlPrefix" : "requests"
+  },
+  "urlName" : "my-requests"
+}

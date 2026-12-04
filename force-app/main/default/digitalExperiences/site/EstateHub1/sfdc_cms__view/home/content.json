@@ -1,0 +1,96 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "Home",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "dxpStyle" : { },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"ea4c3ee1-9f9f-4e38-90b6-f36033a32461\",\"columns\":[{\"UUID\":\"f8a86087-c759-471e-97d5-43f6e93501a2\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "ctaLabel" : "Find a home",
+                "dxpStyle" : { },
+                "headline" : "Find a home you'll love",
+                "placeholder" : "City, neighbourhood or keyword…",
+                "subheadline" : "Browse verified listings, book a viewing and make an offer — all in one place."
+              },
+              "definition" : "c:estateHeroBanner",
+              "id" : "f6a0fe45-a1eb-4784-88cf-73281b59b0c5",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "dxpStyle" : { },
+                "limit" : 6,
+                "title" : "Featured properties"
+              },
+              "definition" : "c:estateFeaturedProperties",
+              "id" : "64c0486a-520c-4795-9095-7d576bd24d1d",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "channelId" : "",
+                "headingLevel" : "2",
+                "pageSize" : 3,
+                "showAllLink" : true,
+                "subtitle" : "",
+                "title" : "Buyer's guides"
+              },
+              "definition" : "c:estateGuideList",
+              "id" : "ee199ec0-753c-49ff-8153-6f196eb77d1b",
+              "type" : "component"
+            } ],
+            "id" : "f8a86087-c759-471e-97d5-43f6e93501a2",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "ea4c3ee1-9f9f-4e38-90b6-f36033a32461",
+          "type" : "component"
+        } ],
+        "id" : "6e14fc59-041e-48e2-92fb-3f62c6c952c8",
+        "name" : "content",
+        "title" : "Content",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "customHeadTags" : "",
+            "description" : "",
+            "dxpStyle" : { },
+            "pageTitle" : "Home",
+            "recordId" : "{!recordId}"
+          },
+          "definition" : "community_builder:seoAssistant",
+          "id" : "f18cfb35-5168-427c-af5b-c4d6d876c5b0",
+          "type" : "component"
+        } ],
+        "id" : "ca305578-00f3-4b14-a325-3b3c4649fc07",
+        "name" : "sfdcHiddenRegion",
+        "title" : "sfdcHiddenRegion",
+        "type" : "region"
+      } ],
+      "definition" : "community_layout:sldsFlexibleLayout",
+      "id" : "be72a954-e454-448f-a824-0370861e9d63",
+      "type" : "component"
+    },
+    "dataProviders" : [ ],
+    "themeLayoutType" : "MArqDfXAqd3W7l3QEcSj3xQf2w4rtK",
+    "viewType" : "home"
+  },
+  "urlName" : "home"
+}

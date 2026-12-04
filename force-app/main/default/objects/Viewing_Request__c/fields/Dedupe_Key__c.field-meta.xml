@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Dedupe_Key__c</fullName>
+    <caseSensitive>false</caseSensitive>
+    <externalId>true</externalId>
+    <label>Dedupe Key</label>
+    <length>255</length>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>true</unique>
+    <description>Deterministic hash of property, email, preferred date and time window. The unique constraint is what makes duplicate submissions impossible.</description>
+    <inlineHelpText>Set automatically. Do not edit.</inlineHelpText>
+</CustomField>

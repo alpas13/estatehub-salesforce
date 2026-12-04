@@ -1,0 +1,24 @@
+<template>
+  <button
+    class={buttonClass}
+    data-testid="favorite-btn"
+    data-property-id={propertyId}
+    aria-pressed={isFavorite}
+    aria-label={ariaLabel}
+    onclick={handleClick}
+  >
+    <svg
+      class="estate-fav__icon"
+      viewBox="0 0 24 24"
+      focusable="false"
+      aria-hidden="true"
+    >
+      <path
+        d="M12 20.5 3.9 12.4a4.8 4.8 0 0 1 0-6.8 4.8 4.8 0 0 1 6.8 0L12 6.9l1.3-1.3a4.8 4.8 0 0 1 6.8 0 4.8 4.8 0 0 1 0 6.8L12 20.5Z"
+      ></path>
+    </svg>
+    <template if:true={hasLabel}>
+      <span class="estate-fav__label">{label}</span>
+    </template>
+  </button>
+</template>

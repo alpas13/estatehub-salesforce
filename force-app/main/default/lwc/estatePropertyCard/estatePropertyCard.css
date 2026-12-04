@@ -1,0 +1,198 @@
+@import "c/estateMediaPlaceholder";
+
+.estate-card {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  height: 100%;
+  cursor: pointer;
+  border: 1px solid var(--estate-color-border-card, #e5e5e5);
+  border-radius: var(--slds-g-radius-border-4, 1rem);
+  overflow: hidden;
+  background: var(--slds-g-color-surface-container-1, #ffffff);
+  box-shadow: var(--estate-elevation-1, 0 1px 2px rgba(24, 24, 24, 0.06));
+  transition: box-shadow 140ms ease-out;
+}
+
+.estate-card:hover {
+  box-shadow: var(--estate-elevation-2, 0 4px 12px rgba(24, 24, 24, 0.1));
+}
+
+:host {
+  display: block;
+  height: 100%;
+}
+
+.estate-card__link {
+  display: block;
+}
+
+/* Explicit states increase specificity over global link styles. */
+.estate-card__link:hover,
+.estate-card__link:link,
+.estate-card__link:visited,
+.estate-card__link:focus {
+  color: inherit;
+  text-decoration: none;
+}
+
+.estate-card__link:focus-visible {
+  outline: none;
+}
+
+/* The ring lives on the card: an inset ring on the link is painted under the positioned media */
+.estate-card:has(.estate-card__link:focus-visible) {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+  box-shadow: var(--estate-focus-ring, 0 0 0 2px #fff, 0 0 0 4px #0d6e5d);
+}
+
+.estate-card__media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+}
+
+.estate-card__badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: var(--estate-color-featured-bg, #fbefd9);
+  color: var(--estate-color-featured-text, #7a4a10);
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  padding: 4px 10px;
+  border-radius: var(--slds-g-radius-border-pill, 15rem);
+  text-transform: uppercase;
+}
+
+.estate-card__body {
+  padding: 16px;
+}
+
+.estate-card__price {
+  font-family: var(--estate-font-display, 'Newsreader', Georgia, serif);
+  font-weight: 600;
+  font-size: 22px;
+  margin: 0 0 4px;
+  color: var(--estate-color-text-1, #181818);
+}
+
+.estate-card__price-unit {
+  margin-left: 0.25rem;
+}
+
+.estate-card__title {
+  font-weight: 600;
+  font-size: 17px;
+  margin: 0 0 6px;
+  color: var(--estate-color-text-1, #181818);
+}
+
+.estate-card__meta {
+  font-size: 13px;
+  color: var(--estate-color-text-2, #5c5c5c);
+  margin: 0;
+}
+
+.estate-card__city {
+  font-size: 13px;
+  color: var(--estate-color-text-2, #5c5c5c);
+  margin-top: 2px;
+}
+
+.estate-card__image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.estate-card__favorite {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 1;
+}
+
+/* List row (SCR-13): thumbnail, text column, action — no cover overlay. */
+.estate-card--list {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 16px;
+}
+
+.estate-card--list .estate-card__link {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex: 1;
+  min-width: 0;
+}
+
+.estate-card--list .estate-card__media {
+  flex: 0 0 auto;
+  width: 140px;
+  height: 96px;
+  aspect-ratio: auto;
+  border-radius: var(--slds-g-radius-border-3, 0.5rem);
+  overflow: hidden;
+}
+
+.estate-card--list .estate-card__body {
+  padding: 0;
+  min-width: 0;
+}
+
+.estate-card--list .estate-card__price {
+  font-size: 19px;
+}
+
+.estate-card--list .estate-card__title {
+  font-size: 15px;
+}
+
+.estate-card--list .estate-card__favorite {
+  position: static;
+  flex: 0 0 auto;
+}
+
+/* List row: meta and city share one line, as in the favorites list */
+.estate-card--list .estate-card__meta,
+.estate-card--list .estate-card__city {
+  display: inline;
+  margin: 0;
+}
+
+.estate-card--list .estate-card__city::before {
+  content: " · ";
+}
+
+/* Phones: the list row stacks into a card with the favorite over the photo */
+@media (max-width: 599px) {
+  .estate-card--list {
+    display: block;
+    padding: 0;
+  }
+
+  .estate-card--list .estate-card__link {
+    display: block;
+  }
+
+  .estate-card--list .estate-card__media {
+    width: 100%;
+    height: 96px;
+    border-radius: 0;
+  }
+
+  .estate-card--list .estate-card__body {
+    padding: 14px;
+  }
+
+  .estate-card--list .estate-card__favorite {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+  }
+}

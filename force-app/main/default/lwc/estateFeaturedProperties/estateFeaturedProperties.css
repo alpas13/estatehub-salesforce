@@ -1,0 +1,28 @@
+.estate-featured {
+  padding: var(--slds-g-spacing-7, 3rem) 0;
+}
+
+.estate-featured h2 {
+  font-family: var(--estate-font-display, 'Newsreader', Georgia, serif);
+  font-weight: 600;
+  font-size: var(--slds-g-font-scale-6, 1.5rem);
+  line-height: 1.15;
+  margin: 0 0 var(--slds-g-spacing-5, 1.5rem);
+  color: var(--estate-color-text-1, #181818);
+}
+
+.estate-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+  gap: var(--slds-g-spacing-5, 1.5rem);
+}
+
+@media (max-width: 599px) {
+  .estate-featured {
+    padding: var(--slds-g-spacing-6, 2rem) 0;
+  }
+
+  .estate-featured h2 {
+    font-size: var(--slds-g-font-scale-4, 1.25rem);
+  }
+}

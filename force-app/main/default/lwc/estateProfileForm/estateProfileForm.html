@@ -1,0 +1,118 @@
+<template>
+  <template if:true={contactId}>
+    <section class="estate-profile">
+      <template if:true={hasError}>
+        <c-estate-error-panel variant="error"></c-estate-error-panel>
+      </template>
+
+      <template if:false={hasError}>
+        <form
+          class="estate-profile__form"
+          data-testid="profile-form"
+          novalidate
+          aria-busy={isSaving}
+          onsubmit={handleSubmit}
+        >
+          <template if:true={saveError}>
+            <p
+              class="estate-profile__summary"
+              role="alert"
+              data-testid="profile-error"
+            >
+              {saveError}
+            </p>
+          </template>
+
+          <div class="estate-profile__row">
+            <div class="estate-profile__field">
+              <label for="pf-first">First name</label>
+              <input
+                id="pf-first"
+                type="text"
+                autocomplete="given-name"
+                maxlength="40"
+                data-testid="profile-first-name"
+                data-field="firstName"
+                value={firstName}
+                onchange={handleChange}
+              />
+            </div>
+            <div class="estate-profile__field">
+              <label for="pf-last"
+                >Last name
+                <abbr title="required" aria-hidden="true">*</abbr></label
+              >
+              <input
+                id="pf-last"
+                type="text"
+                autocomplete="family-name"
+                maxlength="80"
+                aria-required="true"
+                aria-invalid={lastNameInvalid}
+                aria-describedby="pf-last-err"
+                data-testid="profile-last-name"
+                data-field="lastName"
+                value={lastName}
+                onchange={handleChange}
+              />
+              <template if:true={lastNameError}>
+                <span
+                  id="pf-last-err"
+                  class="estate-profile__error"
+                  role="alert"
+                  >{lastNameError}</span
+                >
+              </template>
+            </div>
+          </div>
+
+          <div class="estate-profile__field">
+            <label for="pf-email">Email (read-only)</label>
+            <output
+              id="pf-email"
+              class="estate-profile__readonly"
+              aria-live="off"
+              data-testid="profile-email"
+              >{email}</output
+            >
+          </div>
+
+          <div class="estate-profile__field">
+            <label for="pf-phone">Phone</label>
+            <input
+              id="pf-phone"
+              type="tel"
+              autocomplete="tel"
+              maxlength="40"
+              data-testid="profile-phone"
+              data-field="phone"
+              value={phone}
+              onchange={handleChange}
+            />
+          </div>
+
+          <div class="estate-profile__actions">
+            <button
+              class="estate-profile__submit"
+              type="submit"
+              data-testid="profile-save"
+              disabled={isSaving}
+            >
+              Save
+            </button>
+          </div>
+        </form>
+
+        <template if:true={isSaved}>
+          <p
+            class="estate-profile__status"
+            role="status"
+            data-testid="profile-saved"
+          >
+            Profile saved.
+          </p>
+        </template>
+      </template>
+    </section>
+  </template>
+</template>

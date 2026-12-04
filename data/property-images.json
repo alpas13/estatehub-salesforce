@@ -1,0 +1,1588 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_000"
+      },
+      "Property__c": "@prop_00",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1691425700585-c108acad6467?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Bright 1-bed apartment in Berlin"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_001"
+      },
+      "Property__c": "@prop_00",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Bright 1-bed apartment in Berlin"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_002"
+      },
+      "Property__c": "@prop_00",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1556911220-bff31c812dba?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Kitchen of Bright 1-bed apartment in Berlin"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_003"
+      },
+      "Property__c": "@prop_01",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1628012209120-d9db7abf7eab?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Spacious 1-bed apartment in Munich"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_004"
+      },
+      "Property__c": "@prop_01",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1605774337664-7a846e9cdf17?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Spacious 1-bed apartment in Munich"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_005"
+      },
+      "Property__c": "@prop_01",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1618221118493-9cfa1a1c00da?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Bedroom of Spacious 1-bed apartment in Munich"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_006"
+      },
+      "Property__c": "@prop_02",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1513584684374-8bab748fbf90?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Modern 2-bed apartment in Hamburg"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_007"
+      },
+      "Property__c": "@prop_02",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Modern 2-bed apartment in Hamburg"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_008"
+      },
+      "Property__c": "@prop_02",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1622372738946-62e02505feb3?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Kitchen of Modern 2-bed apartment in Hamburg"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_009"
+      },
+      "Property__c": "@prop_03",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Renovated 4-bed house in Cologne"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_010"
+      },
+      "Property__c": "@prop_03",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Renovated 4-bed house in Cologne"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_011"
+      },
+      "Property__c": "@prop_03",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1562438668-bcf0ca6578f0?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Bedroom of Renovated 4-bed house in Cologne"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_012"
+      },
+      "Property__c": "@prop_04",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1523217582562-09d0def993a6?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Quiet 4-bed house in Frankfurt"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_013"
+      },
+      "Property__c": "@prop_04",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1600121848594-d8644e57abab?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Quiet 4-bed house in Frankfurt"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_014"
+      },
+      "Property__c": "@prop_04",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Bedroom of Quiet 4-bed house in Frankfurt"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_015"
+      },
+      "Property__c": "@prop_05",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Elegant 4-bed townhouse in Stuttgart"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_016"
+      },
+      "Property__c": "@prop_05",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1616047006789-b7af5afb8c20?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Elegant 4-bed townhouse in Stuttgart"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_017"
+      },
+      "Property__c": "@prop_05",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1617228069096-4638a7ffc906?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Kitchen of Elegant 4-bed townhouse in Stuttgart"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_018"
+      },
+      "Property__c": "@prop_06",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1721815693498-cc28507c0ba2?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Bright studio in Düsseldorf"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_019"
+      },
+      "Property__c": "@prop_06",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Bright studio in Düsseldorf"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_020"
+      },
+      "Property__c": "@prop_06",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1615874959474-d609969a20ed?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Bedroom of Bright studio in Düsseldorf"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_021"
+      },
+      "Property__c": "@prop_07",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1464082354059-27db6ce50048?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Spacious 3-bed apartment in Leipzig"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_022"
+      },
+      "Property__c": "@prop_07",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Spacious 3-bed apartment in Leipzig"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_023"
+      },
+      "Property__c": "@prop_07",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1764526624453-db32c24eca55?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Kitchen of Spacious 3-bed apartment in Leipzig"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_024"
+      },
+      "Property__c": "@prop_08",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1519380400109-9ef80d934359?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Modern 3-bed apartment in Berlin"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_025"
+      },
+      "Property__c": "@prop_08",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1605774337664-7a846e9cdf17?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Modern 3-bed apartment in Berlin"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_026"
+      },
+      "Property__c": "@prop_08",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1556911220-bff31c812dba?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Kitchen of Modern 3-bed apartment in Berlin"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_027"
+      },
+      "Property__c": "@prop_09",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1588846367931-6fd391c119d8?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Renovated 3-bed apartment in Munich"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_028"
+      },
+      "Property__c": "@prop_09",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Renovated 3-bed apartment in Munich"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_029"
+      },
+      "Property__c": "@prop_09",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1618221118493-9cfa1a1c00da?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Bedroom of Renovated 3-bed apartment in Munich"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_030"
+      },
+      "Property__c": "@prop_10",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1698431194884-295617261396?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Quiet 5-bed house in Hamburg"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_031"
+      },
+      "Property__c": "@prop_10",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Quiet 5-bed house in Hamburg"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_032"
+      },
+      "Property__c": "@prop_10",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1622372738946-62e02505feb3?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Kitchen of Quiet 5-bed house in Hamburg"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_033"
+      },
+      "Property__c": "@prop_11",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1618660920685-4505debb785a?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Elegant 6-bed house in Cologne"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_034"
+      },
+      "Property__c": "@prop_11",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1600121848594-d8644e57abab?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Elegant 6-bed house in Cologne"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_035"
+      },
+      "Property__c": "@prop_11",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1562438668-bcf0ca6578f0?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Bedroom of Elegant 6-bed house in Cologne"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_036"
+      },
+      "Property__c": "@prop_12",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1722062767419-ff110d4e7db7?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Bright 3-bed townhouse in Frankfurt"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_037"
+      },
+      "Property__c": "@prop_12",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1616047006789-b7af5afb8c20?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Bright 3-bed townhouse in Frankfurt"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_038"
+      },
+      "Property__c": "@prop_12",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Bedroom of Bright 3-bed townhouse in Frankfurt"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_039"
+      },
+      "Property__c": "@prop_13",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1644643172766-4604c1af6804?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Spacious studio in Stuttgart"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_040"
+      },
+      "Property__c": "@prop_13",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Spacious studio in Stuttgart"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_041"
+      },
+      "Property__c": "@prop_13",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1617228069096-4638a7ffc906?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Kitchen of Spacious studio in Stuttgart"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_042"
+      },
+      "Property__c": "@prop_14",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1601041597271-71988152f98b?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Modern 2-bed apartment in Düsseldorf"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_043"
+      },
+      "Property__c": "@prop_14",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Modern 2-bed apartment in Düsseldorf"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_044"
+      },
+      "Property__c": "@prop_14",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1615874959474-d609969a20ed?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Bedroom of Modern 2-bed apartment in Düsseldorf"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_045"
+      },
+      "Property__c": "@prop_15",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1641317113946-d11cf2e1a108?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Renovated 2-bed apartment in Leipzig"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_046"
+      },
+      "Property__c": "@prop_15",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1605774337664-7a846e9cdf17?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Renovated 2-bed apartment in Leipzig"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_047"
+      },
+      "Property__c": "@prop_15",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1764526624453-db32c24eca55?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Kitchen of Renovated 2-bed apartment in Leipzig"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_048"
+      },
+      "Property__c": "@prop_16",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1571942930656-6b68313bb032?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Quiet 2-bed apartment in Berlin"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_049"
+      },
+      "Property__c": "@prop_16",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Quiet 2-bed apartment in Berlin"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_050"
+      },
+      "Property__c": "@prop_16",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1556911220-bff31c812dba?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Kitchen of Quiet 2-bed apartment in Berlin"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_051"
+      },
+      "Property__c": "@prop_17",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1783197677947-12060a1405fe?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Elegant 6-bed house in Munich"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_052"
+      },
+      "Property__c": "@prop_17",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Elegant 6-bed house in Munich"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_053"
+      },
+      "Property__c": "@prop_17",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1618221118493-9cfa1a1c00da?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Bedroom of Elegant 6-bed house in Munich"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_054"
+      },
+      "Property__c": "@prop_18",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1768768736208-b8f0e498e174?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Bright 6-bed house in Hamburg"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_055"
+      },
+      "Property__c": "@prop_18",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1600121848594-d8644e57abab?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Bright 6-bed house in Hamburg"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_056"
+      },
+      "Property__c": "@prop_18",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1622372738946-62e02505feb3?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Kitchen of Bright 6-bed house in Hamburg"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_057"
+      },
+      "Property__c": "@prop_19",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1628744448840-55bdb2497bd4?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Spacious 5-bed townhouse in Cologne"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_058"
+      },
+      "Property__c": "@prop_19",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1616047006789-b7af5afb8c20?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Spacious 5-bed townhouse in Cologne"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_059"
+      },
+      "Property__c": "@prop_19",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1562438668-bcf0ca6578f0?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Bedroom of Spacious 5-bed townhouse in Cologne"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_060"
+      },
+      "Property__c": "@prop_20",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1691425700585-c108acad6467?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Modern studio in Frankfurt"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_061"
+      },
+      "Property__c": "@prop_20",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Modern studio in Frankfurt"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_062"
+      },
+      "Property__c": "@prop_20",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Bedroom of Modern studio in Frankfurt"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_063"
+      },
+      "Property__c": "@prop_21",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1628012209120-d9db7abf7eab?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Renovated 3-bed apartment in Stuttgart"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_064"
+      },
+      "Property__c": "@prop_21",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Renovated 3-bed apartment in Stuttgart"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_065"
+      },
+      "Property__c": "@prop_21",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1617228069096-4638a7ffc906?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Kitchen of Renovated 3-bed apartment in Stuttgart"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_066"
+      },
+      "Property__c": "@prop_22",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1513584684374-8bab748fbf90?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Quiet 1-bed apartment in Düsseldorf"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_067"
+      },
+      "Property__c": "@prop_22",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1605774337664-7a846e9cdf17?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Quiet 1-bed apartment in Düsseldorf"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_068"
+      },
+      "Property__c": "@prop_22",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1615874959474-d609969a20ed?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Bedroom of Quiet 1-bed apartment in Düsseldorf"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_069"
+      },
+      "Property__c": "@prop_23",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Elegant 2-bed apartment in Leipzig"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_070"
+      },
+      "Property__c": "@prop_23",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Elegant 2-bed apartment in Leipzig"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_071"
+      },
+      "Property__c": "@prop_23",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1764526624453-db32c24eca55?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Kitchen of Elegant 2-bed apartment in Leipzig"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_072"
+      },
+      "Property__c": "@prop_24",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1523217582562-09d0def993a6?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Bright 4-bed house in Berlin"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_073"
+      },
+      "Property__c": "@prop_24",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Bright 4-bed house in Berlin"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_074"
+      },
+      "Property__c": "@prop_24",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1556911220-bff31c812dba?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Kitchen of Bright 4-bed house in Berlin"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_075"
+      },
+      "Property__c": "@prop_25",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Spacious 4-bed house in Munich"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_076"
+      },
+      "Property__c": "@prop_25",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1600121848594-d8644e57abab?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Spacious 4-bed house in Munich"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_077"
+      },
+      "Property__c": "@prop_25",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1618221118493-9cfa1a1c00da?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Bedroom of Spacious 4-bed house in Munich"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_078"
+      },
+      "Property__c": "@prop_26",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1721815693498-cc28507c0ba2?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Modern 4-bed townhouse in Hamburg"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_079"
+      },
+      "Property__c": "@prop_26",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1616047006789-b7af5afb8c20?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Modern 4-bed townhouse in Hamburg"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_080"
+      },
+      "Property__c": "@prop_26",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1622372738946-62e02505feb3?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Kitchen of Modern 4-bed townhouse in Hamburg"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_081"
+      },
+      "Property__c": "@prop_27",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1464082354059-27db6ce50048?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Renovated studio in Cologne"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_082"
+      },
+      "Property__c": "@prop_27",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Renovated studio in Cologne"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_083"
+      },
+      "Property__c": "@prop_27",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1562438668-bcf0ca6578f0?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Bedroom of Renovated studio in Cologne"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_084"
+      },
+      "Property__c": "@prop_28",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1519380400109-9ef80d934359?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Quiet 3-bed apartment in Frankfurt"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_085"
+      },
+      "Property__c": "@prop_28",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Quiet 3-bed apartment in Frankfurt"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_086"
+      },
+      "Property__c": "@prop_28",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Bedroom of Quiet 3-bed apartment in Frankfurt"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_087"
+      },
+      "Property__c": "@prop_29",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1588846367931-6fd391c119d8?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Elegant 3-bed apartment in Stuttgart"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_088"
+      },
+      "Property__c": "@prop_29",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1605774337664-7a846e9cdf17?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Elegant 3-bed apartment in Stuttgart"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_089"
+      },
+      "Property__c": "@prop_29",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1617228069096-4638a7ffc906?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Kitchen of Elegant 3-bed apartment in Stuttgart"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_090"
+      },
+      "Property__c": "@prop_30",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1698431194884-295617261396?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Bright 3-bed apartment in Düsseldorf"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_091"
+      },
+      "Property__c": "@prop_30",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Bright 3-bed apartment in Düsseldorf"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_092"
+      },
+      "Property__c": "@prop_30",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1615874959474-d609969a20ed?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Bedroom of Bright 3-bed apartment in Düsseldorf"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_093"
+      },
+      "Property__c": "@prop_31",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1618660920685-4505debb785a?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Spacious 6-bed house in Leipzig"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_094"
+      },
+      "Property__c": "@prop_31",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Spacious 6-bed house in Leipzig"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_095"
+      },
+      "Property__c": "@prop_31",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1764526624453-db32c24eca55?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Kitchen of Spacious 6-bed house in Leipzig"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_096"
+      },
+      "Property__c": "@prop_32",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1722062767419-ff110d4e7db7?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Modern 6-bed house in Berlin"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_097"
+      },
+      "Property__c": "@prop_32",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1600121848594-d8644e57abab?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Modern 6-bed house in Berlin"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_098"
+      },
+      "Property__c": "@prop_32",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1556911220-bff31c812dba?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Kitchen of Modern 6-bed house in Berlin"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_099"
+      },
+      "Property__c": "@prop_33",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1644643172766-4604c1af6804?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Renovated 5-bed townhouse in Munich"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_100"
+      },
+      "Property__c": "@prop_33",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1616047006789-b7af5afb8c20?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Renovated 5-bed townhouse in Munich"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_101"
+      },
+      "Property__c": "@prop_33",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1618221118493-9cfa1a1c00da?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Bedroom of Renovated 5-bed townhouse in Munich"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_102"
+      },
+      "Property__c": "@prop_34",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1601041597271-71988152f98b?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Quiet studio in Hamburg"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_103"
+      },
+      "Property__c": "@prop_34",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Quiet studio in Hamburg"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_104"
+      },
+      "Property__c": "@prop_34",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1622372738946-62e02505feb3?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Kitchen of Quiet studio in Hamburg"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_105"
+      },
+      "Property__c": "@prop_35",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1641317113946-d11cf2e1a108?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Elegant 2-bed apartment in Cologne"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_106"
+      },
+      "Property__c": "@prop_35",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Elegant 2-bed apartment in Cologne"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_107"
+      },
+      "Property__c": "@prop_35",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1562438668-bcf0ca6578f0?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Bedroom of Elegant 2-bed apartment in Cologne"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_108"
+      },
+      "Property__c": "@prop_36",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1571942930656-6b68313bb032?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Bright 2-bed apartment in Frankfurt"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_109"
+      },
+      "Property__c": "@prop_36",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1605774337664-7a846e9cdf17?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Bright 2-bed apartment in Frankfurt"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_110"
+      },
+      "Property__c": "@prop_36",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Bedroom of Bright 2-bed apartment in Frankfurt"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_111"
+      },
+      "Property__c": "@prop_37",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1783197677947-12060a1405fe?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Spacious 2-bed apartment in Stuttgart"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_112"
+      },
+      "Property__c": "@prop_37",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Spacious 2-bed apartment in Stuttgart"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_113"
+      },
+      "Property__c": "@prop_37",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1617228069096-4638a7ffc906?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Kitchen of Spacious 2-bed apartment in Stuttgart"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_114"
+      },
+      "Property__c": "@prop_38",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1768768736208-b8f0e498e174?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Modern 6-bed house in Düsseldorf"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_115"
+      },
+      "Property__c": "@prop_38",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Modern 6-bed house in Düsseldorf"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_116"
+      },
+      "Property__c": "@prop_38",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1615874959474-d609969a20ed?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Bedroom of Modern 6-bed house in Düsseldorf"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_117"
+      },
+      "Property__c": "@prop_39",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1628744448840-55bdb2497bd4?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Renovated 6-bed house in Leipzig"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_118"
+      },
+      "Property__c": "@prop_39",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1600121848594-d8644e57abab?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Renovated 6-bed house in Leipzig"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_119"
+      },
+      "Property__c": "@prop_39",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1764526624453-db32c24eca55?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Kitchen of Renovated 6-bed house in Leipzig"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_120"
+      },
+      "Property__c": "@prop_40",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1691425700585-c108acad6467?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Quiet 4-bed townhouse in Berlin"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_121"
+      },
+      "Property__c": "@prop_40",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1616047006789-b7af5afb8c20?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Quiet 4-bed townhouse in Berlin"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_122"
+      },
+      "Property__c": "@prop_40",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1556911220-bff31c812dba?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Kitchen of Quiet 4-bed townhouse in Berlin"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_123"
+      },
+      "Property__c": "@prop_41",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1628012209120-d9db7abf7eab?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Elegant studio in Munich"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_124"
+      },
+      "Property__c": "@prop_41",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Elegant studio in Munich"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_125"
+      },
+      "Property__c": "@prop_41",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1618221118493-9cfa1a1c00da?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Bedroom of Elegant studio in Munich"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_126"
+      },
+      "Property__c": "@prop_42",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1513584684374-8bab748fbf90?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Bright 3-bed apartment in Hamburg"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_127"
+      },
+      "Property__c": "@prop_42",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Bright 3-bed apartment in Hamburg"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_128"
+      },
+      "Property__c": "@prop_42",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1622372738946-62e02505feb3?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Kitchen of Bright 3-bed apartment in Hamburg"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_129"
+      },
+      "Property__c": "@prop_43",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Spacious 3-bed apartment in Cologne"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_130"
+      },
+      "Property__c": "@prop_43",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1605774337664-7a846e9cdf17?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Spacious 3-bed apartment in Cologne"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_131"
+      },
+      "Property__c": "@prop_43",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1562438668-bcf0ca6578f0?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Bedroom of Spacious 3-bed apartment in Cologne"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_132"
+      },
+      "Property__c": "@prop_44",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1523217582562-09d0def993a6?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Modern 1-bed apartment in Frankfurt"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_133"
+      },
+      "Property__c": "@prop_44",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Modern 1-bed apartment in Frankfurt"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_134"
+      },
+      "Property__c": "@prop_44",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Bedroom of Modern 1-bed apartment in Frankfurt"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_135"
+      },
+      "Property__c": "@prop_45",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Renovated 4-bed house in Stuttgart"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_136"
+      },
+      "Property__c": "@prop_45",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Renovated 4-bed house in Stuttgart"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_137"
+      },
+      "Property__c": "@prop_45",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1617228069096-4638a7ffc906?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Kitchen of Renovated 4-bed house in Stuttgart"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_138"
+      },
+      "Property__c": "@prop_46",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1721815693498-cc28507c0ba2?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Quiet 5-bed house in Düsseldorf"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_139"
+      },
+      "Property__c": "@prop_46",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1600121848594-d8644e57abab?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Quiet 5-bed house in Düsseldorf"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_140"
+      },
+      "Property__c": "@prop_46",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1615874959474-d609969a20ed?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Bedroom of Quiet 5-bed house in Düsseldorf"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_141"
+      },
+      "Property__c": "@prop_47",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1464082354059-27db6ce50048?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 1,
+      "Is_Cover__c": true,
+      "Alt_Text__c": "Exterior view of Elegant 3-bed townhouse in Leipzig"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_142"
+      },
+      "Property__c": "@prop_47",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1616047006789-b7af5afb8c20?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 2,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Living room of Elegant 3-bed townhouse in Leipzig"
+    },
+    {
+      "attributes": {
+        "type": "Property_Image__c",
+        "referenceId": "img_143"
+      },
+      "Property__c": "@prop_47",
+      "Asset_Key__c": "https://images.unsplash.com/photo-1764526624453-db32c24eca55?w=1200&fit=crop&auto=format&q=70",
+      "Sort_Order__c": 3,
+      "Is_Cover__c": false,
+      "Alt_Text__c": "Kitchen of Elegant 3-bed townhouse in Leipzig"
+    }
+  ]
+}

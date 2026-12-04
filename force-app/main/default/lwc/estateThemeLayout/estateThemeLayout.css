@@ -1,0 +1,47 @@
+.estate-main {
+  /* Exposed so full-bleed blocks (hero) can cancel the page inset exactly */
+  --estate-main-padding-block: var(--slds-g-spacing-4, 1rem);
+  --estate-main-padding-inline: var(--slds-g-spacing-4, 1rem);
+  padding: var(--estate-main-padding-block) var(--estate-main-padding-inline);
+  scroll-margin-top: 5rem; /* sticky header does not obscure the focused element */
+  font-family: var(--estate-font-sans);
+  color: var(--estate-color-text-1, #181818);
+}
+
+@media (min-width: 600px) {
+  .estate-main {
+    --estate-main-padding-block: var(--slds-g-spacing-5, 1.5rem);
+    --estate-main-padding-inline: var(--slds-g-spacing-5, 1.5rem);
+  }
+}
+
+@media (min-width: 1024px) {
+  .estate-main {
+    --estate-main-padding-block: 2rem;
+    --estate-main-padding-inline: 2.5rem;
+  }
+}
+
+.estate-shell {
+  /* Builder sections are edge-to-edge: spacing comes from the theme and the components */
+  --dxp-c-section-content-spacing-block-start: 0;
+  --dxp-c-section-content-spacing-block-end: 0;
+  --dxp-c-section-content-spacing-inline-start: 0;
+  --dxp-c-section-content-spacing-inline-end: 0;
+  --dxp-c-section-columns-max-width: none;
+  --dxp-c-section-content-spacing-block-start-mobile: 0;
+  --dxp-c-section-content-spacing-block-end-mobile: 0;
+  --dxp-c-section-content-spacing-inline-start-mobile: 0;
+  --dxp-c-section-content-spacing-inline-end-mobile: 0;
+  --dxp-c-section-content-spacing-block-start-tablet: 0;
+  --dxp-c-section-content-spacing-block-end-tablet: 0;
+  --dxp-c-section-content-spacing-inline-start-tablet: 0;
+  --dxp-c-section-content-spacing-inline-end-tablet: 0;
+}
+
+@media (max-width: 1023px) {
+  .estate-shell {
+    /* Pages with a fixed bottom bar set this inset on the root element */
+    padding-bottom: var(--estate-page-bottom-inset, 0px);
+  }
+}

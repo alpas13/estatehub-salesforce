@@ -1,0 +1,39 @@
+<template>
+  <template if:true={isLoading}>
+    <div class="estate-post-skeleton" aria-hidden="true"></div>
+  </template>
+
+  <template if:true={showPost}>
+    <article class="estate-post" data-testid="guide-post">
+      <a href={guidesHref} class="estate-post__back">← Guides</a>
+      <p class="estate-post__eyebrow">Guide</p>
+      <h1 class="estate-post__title">{guide.title}</h1>
+      <p class="estate-post__meta" data-testid="guide-meta">{metaLine}</p>
+      <template if:true={guide.coverUrl}>
+        <img class="estate-post__cover" src={guide.coverUrl} alt="" />
+      </template>
+      <template if:false={guide.coverUrl}>
+        <div
+          class="estate-post__cover estate-post__cover_placeholder"
+          data-testid="guide-cover-placeholder"
+        ></div>
+      </template>
+      <c-estate-rich-text value={guide.bodyRichText}></c-estate-rich-text>
+    </article>
+  </template>
+
+  <template if:true={notFound}>
+    <section class="estate-post estate-post-404" data-testid="guide-404">
+      <h1 class="estate-post__title">Guide not found</h1>
+      <p class="estate-post__meta">This guide doesn't exist or was moved.</p>
+      <a href={guidesHref} class="estate-post__back">Back to guides</a>
+    </section>
+  </template>
+
+  <template if:true={hasError}>
+    <c-estate-error-panel
+      variant="error"
+      data-testid="guide-error"
+    ></c-estate-error-panel>
+  </template>
+</template>

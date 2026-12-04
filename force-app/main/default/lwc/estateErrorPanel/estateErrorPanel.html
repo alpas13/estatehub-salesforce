@@ -1,0 +1,53 @@
+<template>
+  <div
+    class={panelClass}
+    role={role}
+    data-variant={variant}
+    data-testid="error-panel"
+  >
+    <template if:true={showIcon}>
+      <lightning-icon
+        class="estate-error__icon"
+        icon-name={iconName}
+        variant={iconVariant}
+        size={iconSize}
+      ></lightning-icon>
+    </template>
+
+    <div class="estate-error__body">
+      <template if:true={showHeading}>
+        <h2 class="estate-error__heading">{displayHeading}</h2>
+      </template>
+      <p class="estate-error__message">{displayMessage}</p>
+
+      <template if:true={hasActionLink}>
+        <a
+          class="estate-error__action"
+          href={resolvedActionUrl}
+          data-testid="error-action"
+          >{resolvedActionLabel}</a
+        >
+      </template>
+      <template if:true={hasActionButton}>
+        <button
+          type="button"
+          class="estate-error__action"
+          data-testid="error-action"
+          onclick={handleAction}
+        >
+          {resolvedActionLabel}
+        </button>
+      </template>
+      <template if:true={showRetry}>
+        <button
+          type="button"
+          class="estate-error__action"
+          data-testid="error-retry"
+          onclick={handleRetry}
+        >
+          Retry
+        </button>
+      </template>
+    </div>
+  </div>
+</template>

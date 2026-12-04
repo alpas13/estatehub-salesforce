@@ -1,0 +1,26 @@
+<template>
+  <template if:true={show}>
+    <section class="estate-featured" data-testid="featured-grid">
+      <h2>{title}</h2>
+      <div class="estate-grid">
+        <template if:true={favoritesReady}>
+          <template for:each={rows} for:item="p">
+            <c-estate-property-card
+              key={p.id}
+              property={p}
+              show-favorite={showFavorite}
+              favorite-state={p.isFavorite}
+            ></c-estate-property-card>
+          </template>
+        </template>
+      </div>
+      <template if:true={hasError}>
+        <c-estate-error-panel
+          variant="error"
+          compact="true"
+          friendly-message="Something went wrong while loading featured properties."
+        ></c-estate-error-panel>
+      </template>
+    </section>
+  </template>
+</template>

@@ -1,0 +1,20 @@
+.estate-map {
+  border-radius: var(--slds-g-radius-border-4, 1rem);
+  overflow: hidden;
+  box-shadow: var(--estate-elevation-1);
+}
+.estate-map lightning-map {
+  display: block;
+}
+.estate-map__attribution {
+  font-size: var(--slds-g-font-scale-neg-1, 0.75rem);
+  color: var(--estate-color-text-2, #5c5c5c);
+  padding: var(--slds-g-spacing-2, 0.5rem);
+}
+.estate-map__fallback {
+  display: flex;
+  align-items: center;
+  gap: var(--slds-g-spacing-2, 0.5rem);
+  padding: var(--slds-g-spacing-5, 1.5rem);
+  font-family: var(--estate-font-sans);
+}

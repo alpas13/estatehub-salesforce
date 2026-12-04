@@ -1,0 +1,96 @@
+.estate-hero {
+  position: relative;
+  /* Full-bleed: cancel the page inset on top and both sides */
+  margin: calc(-1 * var(--estate-main-padding-block, 0px))
+    calc(-1 * var(--estate-main-padding-inline, 0px)) 0;
+  padding: 100px var(--estate-main-padding-inline, 40px) 90px;
+  background: linear-gradient(
+    var(--estate-color-brand-1, #e6f2ef) 0%,
+    var(--estate-color-on-brand, #ffffff) 100%
+  );
+}
+
+.estate-hero__title {
+  font-family: 'Newsreader', Georgia, serif;
+  font-weight: 600;
+  font-size: 56px;
+  line-height: 1.08;
+  margin: 0 0 16px;
+  max-width: 16ch;
+  color: var(--estate-color-text-1, #181818);
+}
+
+.estate-hero__subtitle {
+  font-size: 18px;
+  color: var(--estate-color-text-2, #5c5c5c);
+  margin: 0 0 36px;
+  max-width: 50ch;
+}
+
+.estate-hero__search {
+  display: flex;
+  gap: 12px;
+  max-width: 900px;
+}
+
+.estate-hero__search input {
+  flex: 1 1 0%;
+  font-family: inherit;
+  font-size: 15px;
+  padding: 18px 20px;
+  border: 1px solid var(--slds-g-color-border-2, #747474);
+  border-radius: var(--slds-g-radius-border-3, 0.5rem);
+  background: var(--estate-color-on-brand, #ffffff);
+}
+
+.estate-hero__search input:focus {
+  outline: 2px solid transparent;
+  border-color: var(--estate-color-brand-base, #0d6e5d);
+  box-shadow: var(--estate-focus-ring, 0 0 0 2px #fff, 0 0 0 4px #0d6e5d);
+}
+
+.estate-hero__search button {
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 16px;
+  color: var(--estate-color-on-brand, #ffffff);
+  background: var(--estate-color-brand-base, #0d6e5d);
+  border: none;
+  border-radius: var(--slds-g-radius-border-3, 0.5rem);
+  padding: 0 32px;
+  cursor: pointer;
+  transition: background-color 140ms ease-out;
+}
+
+.estate-hero__search button:hover {
+  background: var(--estate-color-brand-hover, #0a5849);
+}
+
+.estate-hero__search button:focus-visible {
+  outline: 2px solid var(--estate-color-brand-base, #0d6e5d);
+  outline-offset: 2px;
+}
+
+@media (max-width: 768px) {
+  .estate-hero {
+    padding: 64px var(--estate-main-padding-inline, 24px) 56px;
+  }
+
+  .estate-hero__title {
+    font-size: 36px;
+    max-width: 100%;
+  }
+
+  .estate-hero__subtitle {
+    max-width: 100%;
+  }
+
+  .estate-hero__search {
+    flex-direction: column;
+  }
+
+  .estate-hero__search button {
+    /* In a column the button no longer stretches to the input: match its height */
+    min-height: 3.5rem;
+  }
+}

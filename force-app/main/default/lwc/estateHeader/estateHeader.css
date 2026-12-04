@@ -1,0 +1,252 @@
+:host {
+  display: block;
+  height: 64px;
+}
+
+.estate-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  height: 64px;
+  padding: 0 40px;
+  background: #ffffff;
+  border-bottom: 1px solid var(--estate-color-border-card, #e5e5e5);
+}
+
+.estate-header__counter {
+  margin-left: auto;
+}
+
+.estate-header__logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.estate-header__logo-mark {
+  width: 24px;
+  height: 24px;
+  border-radius: var(--slds-g-radius-border-3, 0.5rem);
+  background: var(--estate-color-brand-base, #0d6e5d);
+  flex-shrink: 0;
+}
+
+.estate-header__logo-text {
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--estate-color-text-1, #181818);
+}
+
+.estate-hamburger {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--slds-g-radius-border-2, 0.25rem);
+  background: none;
+  cursor: pointer;
+}
+
+.estate-hamburger__icon {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: var(--estate-color-text-1, #181818);
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.estate-hamburger:focus-visible {
+  outline: 2px solid transparent;
+  box-shadow: var(--estate-focus-ring);
+}
+
+/* Menu drawer: a full-height sheet from the right edge */
+.estate-header__drawer {
+  box-sizing: border-box;
+  width: min(20rem, 85vw);
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0 0 0 auto;
+  padding: 64px 24px 24px;
+  border: 0;
+  background: var(--slds-g-color-surface-container-1, #ffffff);
+}
+
+.estate-header__drawer::backdrop {
+  background: rgba(24, 24, 24, 0.4);
+}
+
+.estate-header__drawer-close {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  min-width: 44px;
+  min-height: 44px;
+  border: 0;
+  border-radius: var(--slds-g-radius-border-circle, 100%);
+  background: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.estate-header__drawer-login {
+  --dxp-c-link-text-color: var(--estate-color-text-1, #181818);
+  --dxp-c-link-text-decoration: none;
+
+  display: block;
+  margin-top: 16px;
+  padding: 12px;
+  border: 1px solid var(--slds-g-color-border-1, #c9c9c9);
+  border-radius: var(--slds-g-radius-border-2, 0.25rem);
+  text-align: center;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.estate-header__drawer-close:focus-visible,
+.estate-header__drawer-login:focus-visible {
+  outline: 2px solid transparent;
+  box-shadow: var(--estate-focus-ring);
+}
+
+.estate-header__drawer-register:link,
+.estate-header__drawer-register:visited {
+  --dxp-c-link-text-color: var(--estate-color-on-brand, #ffffff);
+  --dxp-c-link-text-color-hover: var(--estate-color-on-brand, #ffffff);
+  --dxp-c-link-text-decoration: none;
+
+  display: block;
+  margin-top: 8px;
+  padding: 12px;
+  border-radius: var(--slds-g-radius-border-2, 0.25rem);
+  background: var(--estate-color-brand-base, #0d6e5d);
+  color: var(--estate-color-on-brand, #ffffff);
+  text-align: center;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.estate-header__drawer-register:focus-visible {
+  outline: 2px solid transparent;
+  box-shadow: var(--estate-focus-ring);
+}
+
+.estate-header__drawer-account {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--estate-color-border-card, #e5e5e5);
+}
+
+.estate-header__drawer-account ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.estate-header__drawer-account a {
+  --dxp-c-link-text-color: var(--estate-color-text-2, #5c5c5c);
+  --dxp-c-link-text-decoration: none;
+
+  display: block;
+  padding: 12px 0;
+  font-size: 16px;
+  text-decoration: none;
+}
+
+.estate-header__drawer-account a:focus-visible {
+  outline: 2px solid transparent;
+  box-shadow: var(--estate-focus-ring);
+}
+
+.estate-header__login {
+  --dxp-c-link-text-color: var(--estate-color-text-1, #181818);
+  --dxp-c-link-text-decoration: none;
+  --dxp-c-link-text-decoration-hover: none;
+
+  display: inline-block;
+  padding: 8px 18px;
+  border: 1px solid var(--slds-g-color-border-1, #c9c9c9);
+  border-radius: var(--slds-g-radius-border-2, 0.25rem);
+  color: var(--estate-color-text-1, #181818);
+  text-decoration: none;
+  font-family: var(--estate-font-sans, sans-serif);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.estate-header__auth {
+  display: flex;
+  gap: 8px;
+  margin-left: auto;
+}
+
+/* :link/:visited lift this above the theme's a:link rule (0,2,2), which would repaint the button */
+.estate-header__register:link,
+.estate-header__register:visited {
+  --dxp-c-link-text-color: var(--estate-color-on-brand, #ffffff);
+  --dxp-c-link-text-color-hover: var(--estate-color-on-brand, #ffffff);
+  --dxp-c-link-text-decoration: none;
+  --dxp-c-link-text-decoration-hover: none;
+
+  display: inline-block;
+  padding: 8px 18px;
+  border: 1px solid var(--estate-color-brand-base, #0d6e5d);
+  border-radius: var(--slds-g-radius-border-2, 0.25rem);
+  background: var(--estate-color-brand-base, #0d6e5d);
+  color: var(--estate-color-on-brand, #ffffff);
+  text-decoration: none;
+  font-family: var(--estate-font-sans, sans-serif);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.estate-header__register:link:hover,
+.estate-header__register:visited:hover {
+  background: var(--estate-color-brand-hover, #0a5849);
+  color: var(--estate-color-on-brand, #ffffff);
+}
+
+.estate-header__register:focus-visible {
+  outline: 2px solid transparent;
+  box-shadow: var(--estate-focus-ring);
+}
+
+@media (max-width: 768px) {
+  .estate-header {
+    gap: 12px;
+    padding: 0 16px;
+  }
+
+  /* Navigation, login and the avatar move into the menu drawer */
+  .estate-header c-estate-navigation-menu,
+  .estate-header__auth,
+  .estate-header c-estate-user-menu {
+    display: none;
+  }
+
+  /* The logo takes the free space, so the counter and the menu button sit on the right */
+  .estate-header__logo {
+    margin-right: auto;
+  }
+
+  .estate-header__counter {
+    margin-left: 0;
+  }
+
+  .estate-hamburger {
+    display: inline-flex;
+  }
+}

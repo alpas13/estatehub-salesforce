@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>65.0</apiVersion>
+    <isExposed>true</isExposed>
+    <masterLabel>Mortgage Calculator</masterLabel>
+    <targets>
+        <target>lightningCommunity__Default</target>
+        <target>lightningCommunity__Page</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightningCommunity__Default">
+            <property name="defaultRate" type="Decimal" label="Default interest rate (%)" default="5.0" />
+            <property name="defaultTermYears" type="Integer" label="Default term (years)" default="25" />
+            <property name="defaultDownPayment" type="Integer" label="Default down payment" default="0" />
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

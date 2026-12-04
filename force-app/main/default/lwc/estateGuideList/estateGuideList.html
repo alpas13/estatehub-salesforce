@@ -1,0 +1,78 @@
+<template>
+  <section class="estate-guides" data-testid="guides-list">
+    <template if:true={isTopLevel}>
+      <h1 class="estate-guides__title">{title}</h1>
+    </template>
+    <template if:false={isTopLevel}>
+      <h2 class="estate-guides__title">{title}</h2>
+    </template>
+    <template if:true={subtitle}>
+      <p class="estate-guides__subtitle">{subtitle}</p>
+    </template>
+
+    <template if:true={isLoading}>
+      <div class="estate-guides__grid" aria-hidden="true">
+        <div class="estate-guide-skeleton"></div>
+        <div class="estate-guide-skeleton"></div>
+        <div class="estate-guide-skeleton"></div>
+      </div>
+    </template>
+
+    <template if:true={hasGuides}>
+      <ul class="estate-guides__grid">
+        <template for:each={guides} for:item="g">
+          <li key={g.slug}>
+            <a
+              href={g.href}
+              class="estate-guide-card"
+              data-testid="guide-card"
+              data-slug={g.slug}
+              onclick={handleSelect}
+            >
+              <template if:true={g.coverUrl}>
+                <img class="estate-guide-card__cover" src={g.coverUrl} alt="" />
+              </template>
+              <template if:false={g.coverUrl}>
+                <div
+                  class="estate-guide-card__cover estate-guide-card__cover_placeholder"
+                  data-testid="guide-cover-placeholder"
+                ></div>
+              </template>
+              <div class="estate-guide-card__body">
+                <p class="estate-guide-card__eyebrow">Guide</p>
+                <template if:true={isTopLevel}>
+                  <h2 class="estate-guide-card__title">{g.title}</h2>
+                </template>
+                <template if:false={isTopLevel}>
+                  <h3 class="estate-guide-card__title">{g.title}</h3>
+                </template>
+                <p class="estate-guide-card__excerpt">{g.excerpt}</p>
+              </div>
+            </a>
+          </li>
+        </template>
+      </ul>
+      <template if:true={showAllLink}>
+        <a
+          class="estate-guides__all"
+          href={allGuidesHref}
+          data-testid="guides-all"
+          >All guides →</a
+        >
+      </template>
+    </template>
+
+    <template if:true={isEmpty}>
+      <p class="estate-guides__empty" data-testid="guides-empty">
+        No guides yet
+      </p>
+    </template>
+
+    <template if:true={hasError}>
+      <c-estate-error-panel
+        variant="error"
+        data-testid="guides-error"
+      ></c-estate-error-panel>
+    </template>
+  </section>
+</template>

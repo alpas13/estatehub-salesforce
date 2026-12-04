@@ -1,0 +1,17 @@
+# List files or directories below to ignore them when running prettier
+# More information: https://prettier.io/docs/en/ignore.html
+#
+
+**/staticresources/**
+.localdevserver
+.sfdx
+.sf
+.vscode
+node_modules/
+**/*.xml
+
+coverage/
+
+# Platform-generated Experience Cloud site metadata — do not reformat
+force-app/main/default/digitalExperiences/
+force-app/main/default/digitalExperienceConfigs/

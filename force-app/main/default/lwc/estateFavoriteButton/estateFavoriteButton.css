@@ -1,0 +1,95 @@
+.estate-fav {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 1px solid var(--estate-color-border-card, #e5e5e5);
+  border-radius: var(--slds-g-radius-border-circle, 100%);
+  background: rgba(255, 255, 255, 0.92);
+  cursor: pointer;
+  transition: background var(--estate-motion-fast, 140ms) ease,
+    border-color var(--estate-motion-fast, 140ms) ease;
+}
+
+/* Extends the hit area to 44x44 without changing the visual circle */
+.estate-fav::before {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: var(--slds-g-radius-border-circle, 100%);
+}
+
+.estate-fav--sm {
+  width: 32px;
+  height: 32px;
+}
+
+.estate-fav:focus-visible {
+  outline: 2px solid transparent;
+  box-shadow: var(--estate-focus-ring, 0 0 0 2px #fff, 0 0 0 4px #0d6e5d);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .estate-fav {
+    transition: none;
+  }
+}
+
+.estate-fav__icon {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: var(--slds-g-color-border-2, #747474);
+  stroke-width: 2;
+  stroke-linejoin: round;
+  transition: fill var(--estate-motion-fast, 140ms) ease,
+    stroke var(--estate-motion-fast, 140ms) ease;
+}
+
+.estate-fav[aria-pressed="true"] .estate-fav__icon {
+  fill: var(--estate-color-brand-base, #0d6e5d);
+  stroke: var(--estate-color-brand-base, #0d6e5d);
+}
+
+.estate-fav--inline {
+  grid-auto-flow: column;
+  gap: 8px;
+  width: auto;
+  height: auto;
+  padding: 12px 18px;
+  border-radius: var(--slds-g-radius-border-2, 0.25rem);
+  color: var(--estate-color-brand-base, #0d6e5d);
+  font-family: var(--estate-font-sans, sans-serif);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* The visual box already clears 44px, so the hit-area expander is not needed. */
+.estate-fav--inline::before {
+  content: none;
+}
+
+.estate-fav--inline[aria-pressed="true"] {
+  background: var(--slds-g-color-surface-1, #fff);
+  border-color: var(--slds-g-color-border-1, #c9c9c9);
+}
+
+/* Full-width text button in the detail page action rail */
+.estate-fav--text {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 16px;
+  justify-content: center;
+  border-color: var(--slds-g-color-border-1, #c9c9c9);
+  background: var(--slds-g-color-surface-container-1, #ffffff);
+  color: var(--estate-color-text-1, #181818);
+  font-size: 14px;
+}
+
+.estate-fav--text .estate-fav__icon {
+  width: 16px;
+  height: 16px;
+}

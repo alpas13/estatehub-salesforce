@@ -1,0 +1,88 @@
+.estate-filters {
+  box-sizing: border-box;
+  width: 100%;
+  padding: var(--slds-g-spacing-5, 1.5rem);
+  background: var(--slds-g-color-surface-1, #fff);
+  border: 1px solid var(--estate-color-border-card, #e5e5e5);
+  border-radius: var(--slds-g-radius-border-4, 1rem);
+  box-shadow: var(--estate-elevation-1, 0 1px 2px rgba(24, 24, 24, 0.06));
+  font-family: var(--estate-font-sans, 'Public Sans', 'Salesforce Sans', -apple-system, 'Segoe UI', sans-serif);
+}
+
+/* Inside the bottom sheet the dialog is the surface, so the panel drops its own card */
+.estate-filters--sheet {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.estate-filters__title {
+  margin: 0 0 var(--slds-g-spacing-5, 1.5rem);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--estate-color-text-1, #181818);
+}
+
+.estate-filters fieldset {
+  border: 0;
+  margin: 0 0 var(--slds-g-spacing-5, 1.5rem);
+  padding: 0;
+}
+
+.estate-filters fieldset:last-of-type {
+  margin-bottom: 0;
+}
+
+.estate-filters legend {
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--estate-color-text-3, #747474);
+}
+
+.estate-filters label {
+  display: block;
+  margin-bottom: var(--slds-g-spacing-1, 0.25rem);
+  font-size: 12px;
+  color: var(--estate-color-text-3, #747474);
+}
+
+.estate-filters__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--slds-g-spacing-3, 0.75rem);
+}
+
+.estate-filters__field {
+  min-width: 0;
+}
+
+.estate-filters__row input {
+  margin-bottom: 0;
+}
+
+.estate-filters select,
+.estate-filters input {
+  width: 100%;
+  min-height: 44px;
+  padding: var(--slds-g-spacing-2, 0.5rem) var(--slds-g-spacing-3, 0.75rem);
+  margin-bottom: var(--slds-g-spacing-3, 0.75rem);
+  border: 1px solid var(--slds-g-color-border-2, #747474);
+  border-radius: var(--slds-g-radius-border-2, 0.25rem);
+  background: var(--slds-g-color-surface-1, #fff);
+  font: inherit;
+  font-size: 14px;
+  color: var(--estate-color-text-1, #181818);
+}
+
+.estate-filters select:last-child,
+.estate-filters input:last-child {
+  margin-bottom: 0;
+}
+
+.estate-filters select:focus-visible,
+.estate-filters input:focus-visible {
+  outline: 2px solid var(--estate-color-brand-base, #0d6e5d);
+  outline-offset: 2px;
+  border-color: var(--estate-color-brand-base, #0d6e5d);
+}

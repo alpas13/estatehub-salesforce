@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>65.0</apiVersion>
+    <isExposed>true</isExposed>
+    <masterLabel>Guide List</masterLabel>
+    <targets>
+        <target>lightningCommunity__Page</target>
+        <target>lightningCommunity__Default</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightningCommunity__Default">
+            <property name="channelId" type="String" label="CMS channel ID (optional)" />
+            <property name="pageSize" type="Integer" default="9" label="Page size" />
+            <property name="title" type="String" default="Buyer's guides" label="Section title" />
+            <property name="subtitle" type="String" default="Tips for searching, viewing and making offers." label="Section subtitle" />
+            <property name="headingLevel" type="String" default="1" datasource="1,2" label="Heading level" />
+            <property name="showAllLink" type="Boolean" default="false" label="Show 'All guides' link" />
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

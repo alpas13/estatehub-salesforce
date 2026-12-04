@@ -1,0 +1,17 @@
+<template>
+  <div class="slds-p-around_medium">
+    <lightning-button
+      label="Geocode address"
+      variant="brand"
+      disabled={disabled}
+      onclick={handleClick}
+      data-testid="geocode-btn"
+    ></lightning-button>
+    <template if:true={inFlight}>
+      <lightning-spinner
+        alternative-text="Geocoding"
+        size="small"
+      ></lightning-spinner>
+    </template>
+  </div>
+</template>

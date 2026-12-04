@@ -1,0 +1,115 @@
+.estate-guides__title {
+  margin: 0 0 var(--slds-g-spacing-1, 0.25rem);
+  font-family: var(--estate-font-display, "Newsreader", Georgia, serif);
+  font-weight: 600;
+  font-size: 32px;
+  color: var(--estate-color-text-1, #181818);
+}
+
+.estate-guides__subtitle {
+  margin: 0 0 28px;
+  font-size: 14px;
+  color: var(--estate-color-text-3, #747474);
+}
+
+.estate-guides__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--slds-g-spacing-5, 1.5rem);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.estate-guide-card {
+  display: block;
+  height: 100%;
+  border: 1px solid var(--estate-color-border-card, #e5e5e5);
+  border-radius: var(--slds-g-radius-border-4, 1rem);
+  overflow: hidden;
+  background: var(--slds-g-color-surface-1, #ffffff);
+  color: var(--estate-color-text-1, #181818);
+  transition: box-shadow var(--estate-motion-base, 200ms);
+}
+
+/* Explicit states override global link styles of the theme. */
+.estate-guide-card:link,
+.estate-guide-card:visited,
+.estate-guide-card:hover,
+.estate-guide-card:focus {
+  color: inherit;
+  text-decoration: none;
+}
+
+.estate-guide-card:hover {
+  box-shadow: var(--estate-elevation-2, 0 4px 12px rgba(24, 24, 24, 0.1));
+}
+
+.estate-guide-card:focus-visible {
+  outline: 2px solid var(--estate-color-brand-base, #0d6e5d);
+  outline-offset: -2px;
+}
+
+.estate-guide-card__cover {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-bottom: 1px solid var(--estate-color-border-card, #e5e5e5);
+}
+
+.estate-guide-card__cover_placeholder {
+  background: var(--slds-g-color-surface-2, #f3f3f3);
+}
+
+.estate-guide-card__body {
+  padding: var(--slds-g-spacing-4, 1rem);
+}
+
+.estate-guide-card__eyebrow {
+  margin: 0 0 var(--slds-g-spacing-2, 0.375rem);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--estate-color-brand-base, #0d6e5d);
+}
+
+.estate-guide-card__title {
+  margin: 0 0 var(--slds-g-spacing-2, 0.375rem);
+  font-family: var(--estate-font-display, "Newsreader", Georgia, serif);
+  font-weight: 600;
+  font-size: 19px;
+}
+
+.estate-guide-card__cover_placeholder {
+  background: var(--estate-color-surface-placeholder, #eef0ef);
+}
+
+.estate-guide-card__excerpt,
+.estate-guides__empty {
+  margin: 0;
+  font-size: 13px;
+  color: var(--estate-color-text-3, #747474);
+}
+
+.estate-guide-skeleton {
+  height: 18rem;
+  border-radius: var(--slds-g-radius-border-4, 1rem);
+  background: var(--slds-g-color-surface-2, #f3f3f3);
+}
+
+.estate-guides__all {
+  --dxp-c-link-text-decoration: none;
+  --dxp-c-link-text-decoration-hover: underline;
+
+  display: inline-block;
+  margin-top: var(--slds-g-spacing-5, 1.5rem);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+/* Teaser without a subtitle: keep the same distance between heading and cards */
+.estate-guides__title + .estate-guides__grid {
+  margin-top: 1.5rem;
+}

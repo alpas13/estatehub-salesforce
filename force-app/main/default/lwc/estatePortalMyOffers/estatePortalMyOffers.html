@@ -1,0 +1,63 @@
+<template>
+  <section class="estate-offers">
+    <template if:true={rows.length}>
+      <table class="estate-table" data-testid="offers-table" role="table">
+        <caption class="slds-assistive-text">
+          My offers
+        </caption>
+        <thead role="rowgroup">
+          <tr role="row">
+            <th scope="col" role="columnheader">Property</th>
+            <th scope="col" role="columnheader">Amount</th>
+            <th scope="col" role="columnheader">Submitted</th>
+            <th scope="col" role="columnheader">Status</th>
+          </tr>
+        </thead>
+        <tbody role="rowgroup">
+          <template for:each={rows} for:item="o">
+            <tr key={o.name} role="row">
+              <td role="cell" class="estate-table__property">
+                <a href={o.detailUrl}>{o.propertyTitle}</a>
+              </td>
+              <td role="cell" data-label="Amount">
+                <lightning-formatted-number
+                  value={o.amount}
+                  format-style="currency"
+                  currency-code={o.currencyIso}
+                  maximum-fraction-digits="0"
+                ></lightning-formatted-number>
+              </td>
+              <td role="cell" data-label="Submitted">
+                <lightning-formatted-date-time
+                  value={o.submittedDate}
+                  year="numeric"
+                  month="short"
+                  day="2-digit"
+                ></lightning-formatted-date-time>
+              </td>
+              <td role="cell" class="estate-table__status">
+                <span class={o.statusClass}>{o.status}</span>
+              </td>
+            </tr>
+          </template>
+        </tbody>
+      </table>
+    </template>
+
+    <template if:true={isEmpty}>
+      <div class="estate-onboarding" data-testid="offers-empty">
+        <h2 class="estate-onboarding__title">No offers yet</h2>
+        <p class="estate-onboarding__text">
+          Make an offer on a listing and it will appear here.
+        </p>
+        <a class="estate-onboarding__cta" href="/properties"
+          >Browse properties</a
+        >
+      </div>
+    </template>
+
+    <template if:true={hasError}>
+      <c-estate-error-panel variant="error"></c-estate-error-panel>
+    </template>
+  </section>
+</template>

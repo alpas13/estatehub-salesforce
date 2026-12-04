@@ -1,0 +1,18 @@
+{
+  "orgName": "EstateHub Scratch",
+  "edition": "Developer",
+  "language": "en_US",
+  "country": "DE",
+  "features": ["Communities"],
+  "settings": {
+    "lightningExperienceSettings": {
+      "enableS1DesktopEnabled": true
+    },
+    "communitiesSettings": {
+      "enableNetworksEnabled": true
+    },
+    "experienceBundleSettings": {
+      "enableExperienceBundleMetadata": true
+    }
+  }
+}

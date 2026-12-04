@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+  <apiVersion>65.0</apiVersion>
+  <isExposed>true</isExposed>
+  <masterLabel>Estate Property Detail</masterLabel>
+  <description>Property detail page: resolves a property by its slug and renders characteristics and description.</description>
+  <targets>
+    <target>lightningCommunity__Page</target>
+    <target>lightningCommunity__Default</target>
+  </targets>
+  <targetConfigs>
+    <targetConfig targets="lightningCommunity__Default">
+      <property
+        name="slug"
+        type="String"
+        label="Property slug"
+        description="Human-readable property identifier, normally bound to the page route parameter."
+      />
+    </targetConfig>
+  </targetConfigs>
+</LightningComponentBundle>

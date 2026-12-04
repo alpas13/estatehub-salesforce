@@ -1,0 +1,104 @@
+<template>
+  <section class="estate-dashboard" aria-busy={isLoading}>
+    <template if:true={isLoading}>
+      <div
+        class="estate-kpi-row"
+        data-testid="dashboard-loading"
+        aria-hidden="true"
+      >
+        <span class="estate-skeleton"></span>
+        <span class="estate-skeleton"></span>
+        <span class="estate-skeleton"></span>
+      </div>
+    </template>
+
+    <template if:true={showTiles}>
+      <ul class="estate-kpi-row">
+        <li>
+          <a
+            class="estate-kpi estate-kpi--brand"
+            href="/portal/favorites"
+            data-testid="kpi-favorites"
+            aria-label={favoritesLabel}
+          >
+            <span class="estate-kpi__num">
+              <lightning-formatted-number
+                value={summary.favorites}
+              ></lightning-formatted-number>
+            </span>
+            <span class="estate-kpi__label">Saved favorites</span>
+            <span class="estate-kpi__more" aria-hidden="true"
+              >View all &rarr;</span
+            >
+          </a>
+        </li>
+        <li>
+          <a
+            class="estate-kpi"
+            href="/portal/requests"
+            data-testid="kpi-requests"
+            aria-label={requestsLabel}
+          >
+            <span class="estate-kpi__num">
+              <lightning-formatted-number
+                value={summary.activeRequests}
+              ></lightning-formatted-number>
+            </span>
+            <span class="estate-kpi__label">Active viewing requests</span>
+            <span class="estate-kpi__more" aria-hidden="true"
+              >View all &rarr;</span
+            >
+          </a>
+        </li>
+        <li>
+          <a
+            class="estate-kpi"
+            href="/portal/offers"
+            data-testid="kpi-offers"
+            aria-label={offersLabel}
+          >
+            <span class="estate-kpi__num">
+              <lightning-formatted-number
+                value={summary.offers}
+              ></lightning-formatted-number>
+            </span>
+            <span class="estate-kpi__label">Offers submitted</span>
+            <span class="estate-kpi__more" aria-hidden="true"
+              >View all &rarr;</span
+            >
+          </a>
+        </li>
+      </ul>
+    </template>
+
+    <template if:true={isEmpty}>
+      <div class="estate-onboarding" data-testid="dashboard-empty">
+        <h2 class="estate-onboarding__title">Nothing saved yet</h2>
+        <p class="estate-onboarding__text">
+          Favorites, viewing requests and offers will show up here.
+        </p>
+        <a class="estate-onboarding__cta" href="/properties"
+          >Browse properties</a
+        >
+      </div>
+    </template>
+
+    <template if:true={hasError}>
+      <c-estate-error-panel variant="error"></c-estate-error-panel>
+    </template>
+
+    <template if:false={isEmpty}>
+      <nav class="estate-quick-links" aria-label="Portal shortcuts">
+        <a class="estate-quick-link" href="/properties"
+          >Browse properties &rarr;</a
+        >
+        <a class="estate-quick-link" href="/portal/favorites"
+          >My favorites &rarr;</a
+        >
+        <a class="estate-quick-link" href="/portal/profile"
+          >Edit profile &rarr;</a
+        >
+      </nav>
+    </template>
+  </section>
+</template>

@@ -1,0 +1,261 @@
+.estate-detail {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  column-gap: 40px;
+  row-gap: var(--slds-g-spacing-5, 1.5rem);
+  align-items: start;
+}
+
+.estate-detail__breadcrumb {
+  grid-column: 1 / -1;
+}
+
+.estate-detail__breadcrumb ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--slds-g-font-scale-1, 0.8125rem);
+  color: var(--estate-color-text-2, #5c5c5c);
+}
+
+.estate-detail__breadcrumb li + li::before {
+  content: "/";
+  margin-right: 0.25rem;
+  color: var(--estate-color-text-3, #747474);
+}
+
+.estate-detail__breadcrumb a {
+  color: var(--estate-color-brand-base, #0d6e5d);
+  text-decoration: none;
+}
+
+.estate-detail__breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.estate-detail__main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2rem;
+  min-width: 0;
+}
+
+.estate-detail__rail {
+  position: sticky;
+  top: 6rem; /* clears the sticky site header */
+  padding: var(--slds-g-spacing-6, 1.5rem);
+  border: 1px solid var(--estate-color-border-card, #e5e5e5);
+  border-radius: var(--slds-g-radius-border-4, 1rem);
+  background: var(--slds-g-color-surface-container-1, #ffffff);
+  box-shadow: var(--estate-elevation-1);
+}
+
+.estate-detail__calculator {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid var(--estate-color-border-card, #e5e5e5);
+}
+
+.estate-detail__rail-title {
+  margin: 0 0 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--estate-color-text-1, #181818);
+}
+
+.estate-detail__price--inline {
+  display: none;
+}
+
+.estate-detail__price-unit {
+  margin-left: 0.25rem;
+}
+
+.estate-detail__secondary-ctas {
+  display: flex;
+  gap: var(--slds-g-spacing-3, 0.75rem);
+  margin-bottom: 0;
+}
+
+.estate-detail__secondary-ctas > * {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+@media (max-width: 1023px) {
+  .estate-detail__rail {
+    position: static;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+  }
+
+  .estate-detail__breadcrumb {
+    display: none;
+  }
+
+  .estate-detail__title {
+    font-size: 1.5rem;
+  }
+
+  .estate-detail {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .estate-detail__actions {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 10;
+    display: flex;
+    gap: var(--slds-g-spacing-2, 0.5rem);
+    padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+    background: var(--slds-g-color-surface-container-1, #ffffff);
+    border-top: 1px solid var(--estate-color-border-card, #e5e5e5);
+  }
+
+  .estate-detail__actions .estate-detail__request-cta {
+    flex: 1 1 0;
+    margin: 0;
+    font-size: 14px;
+  }
+
+  .estate-detail__actions > *,
+  .estate-detail__actions .estate-detail__secondary-ctas > * {
+    min-width: 0;
+  }
+
+  .estate-detail__actions .estate-detail__offer-cta {
+    flex: 1 1 0;
+  }
+
+  .estate-detail__actions c-estate-favorite-button {
+    flex: 0 0 auto;
+  }
+
+  /* In the bar the favorite and offer buttons sit in the same row as the request */
+  .estate-detail__actions .estate-detail__secondary-ctas {
+    display: contents;
+  }
+
+  .estate-detail__price--inline {
+    display: block;
+    margin: 0 0 var(--slds-g-spacing-2, 0.5rem);
+  }
+
+  .estate-detail__price--rail {
+    display: none;
+  }
+}
+
+.estate-detail__title {
+  font-family: var(--estate-font-display, "Newsreader", Georgia, serif);
+  font-size: var(--slds-g-font-scale-8, 2.25rem);
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--estate-color-text-1, #181818);
+  margin: 0 0 var(--slds-g-spacing-2, 0.5rem);
+}
+
+.estate-detail__price {
+  font-family: var(--estate-font-display, "Newsreader", Georgia, serif);
+  font-weight: 600;
+  font-size: 34px;
+  line-height: 1.1;
+  color: var(--estate-color-text-1, #181818);
+  margin: 0 0 var(--slds-g-spacing-3, 0.75rem);
+}
+
+.estate-detail__meta,
+.estate-detail__address {
+  color: var(--estate-color-text-2, #5c5c5c);
+  margin: 0 0 var(--slds-g-spacing-1, 0.25rem);
+}
+
+.estate-detail__facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--slds-g-spacing-4, 1rem) 48px;
+  margin: 0;
+  padding: 20px 0;
+  border-top: 1px solid var(--estate-color-border-card, #e5e5e5);
+  border-bottom: 1px solid var(--estate-color-border-card, #e5e5e5);
+}
+
+.estate-detail__fact dt {
+  font-size: 12px;
+  color: var(--estate-color-text-3, #747474);
+}
+
+.estate-detail__fact dd {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--estate-color-text-1, #181818);
+}
+
+.estate-detail__section-title {
+  margin: 0 0 12px;
+  font-family: var(--estate-font-display, "Newsreader", Georgia, serif);
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--estate-color-text-1, #181818);
+}
+
+.estate-detail__map {
+  margin-bottom: 0.5rem;
+}
+
+.estate-detail__request-cta {
+  width: 100%;
+  min-height: 2.75rem;
+  margin-bottom: var(--slds-g-spacing-3, 0.75rem);
+  font-family: inherit;
+  font-size: var(--slds-g-font-scale-2, 1rem);
+  font-weight: 600;
+  color: var(--estate-color-on-brand, #ffffff);
+  background: var(--estate-color-brand-base, #0d6e5d);
+  border: none;
+  border-radius: var(--slds-g-radius-border-2, 0.25rem);
+  cursor: pointer;
+}
+
+.estate-detail__request-cta:focus-visible {
+  outline: 2px solid transparent;
+  box-shadow: var(--estate-focus-ring, 0 0 0 2px #fff, 0 0 0 4px #0d6e5d);
+}
+
+.estate-detail__request-done {
+  margin: 0;
+  padding: var(--slds-g-spacing-4, 1rem) var(--slds-g-spacing-5, 1.5rem);
+  font-weight: 600;
+  color: var(--estate-color-success-text, #215c33);
+  background: var(--estate-color-success-bg, #e3f3e8);
+  border: 1px solid var(--estate-color-success-border, #2e844a);
+  border-radius: var(--slds-g-radius-border-2, 0.25rem);
+}
+
+.estate-detail__offer-cta {
+  width: 100%;
+  min-height: 2.75rem;
+  margin-bottom: 0;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--estate-color-brand-base, #0d6e5d);
+  background: var(--slds-g-color-surface-container-1, #ffffff);
+  border: 1px solid var(--slds-g-color-border-1, #c9c9c9);
+  border-radius: var(--slds-g-radius-border-2, 0.25rem);
+  cursor: pointer;
+}
+
+.estate-detail__offer-cta:focus-visible {
+  outline: 2px solid transparent;
+  box-shadow: var(--estate-focus-ring, 0 0 0 2px #fff, 0 0 0 4px #0d6e5d);
+}

@@ -1,0 +1,42 @@
+.estate-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--slds-g-spacing-2, 0.5rem) var(--slds-g-spacing-5, 1.5rem);
+  padding: var(--slds-g-spacing-4, 1rem);
+  border-top: 1px solid var(--estate-color-border-card, #e5e5e5);
+  font-family: var(--estate-font-sans, sans-serif);
+  font-size: 13px;
+  color: var(--estate-color-text-3, #747474);
+}
+
+.estate-footer p {
+  margin: 0;
+}
+
+.estate-footer a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.estate-footer a:hover {
+  text-decoration: underline;
+}
+
+.estate-footer a:focus-visible {
+  outline: 2px solid transparent;
+  box-shadow: var(--estate-focus-ring);
+  text-decoration: underline;
+}
+
+@media (min-width: 600px) {
+  .estate-footer {
+    padding: var(--slds-g-spacing-5, 1.5rem);
+  }
+}
+
+@media (min-width: 1024px) {
+  .estate-footer {
+    padding: 2rem 2.5rem;
+  }
+}

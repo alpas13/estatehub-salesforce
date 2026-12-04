@@ -1,0 +1,12 @@
+{
+  "type" : "sfdc_cms__route",
+  "title" : "My Offers",
+  "contentBody" : {
+    "activeViewId" : "My_Offers",
+    "configurationTags" : [ ],
+    "pageAccess" : "RequiresLogin",
+    "routeType" : "custom-offers",
+    "urlPrefix" : "offers"
+  },
+  "urlName" : "my-offers"
+}

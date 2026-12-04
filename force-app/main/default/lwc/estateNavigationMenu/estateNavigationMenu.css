@@ -1,0 +1,44 @@
+.estate-nav {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: var(--estate-nav-gap, 1.5rem);
+}
+
+.estate-nav .estate-nav__link {
+  font-size: var(--slds-g-font-scale-1, 0.875rem);
+  font-weight: 400;
+  text-decoration: none;
+  color: var(--estate-color-text-2, #5c5c5c);
+}
+
+.estate-nav .estate-nav__link:hover,
+.estate-nav .estate-nav__link:focus-visible {
+  color: var(--estate-color-brand-base, #0d6e5d);
+}
+
+.estate-nav__link:focus-visible {
+  outline: 2px solid transparent;
+  box-shadow: var(--estate-focus-ring, 0 0 0 2px #fff, 0 0 0 4px #0d6e5d);
+  outline-offset: 2px;
+}
+
+/* Current route: bold + dark neutral, per prototype header (Home vs.
+   the muted siblings). Brand green stays reserved for hover/focus. */
+.estate-nav .estate-nav__link_active {
+  font-weight: 600;
+  color: var(--estate-color-text-1, #181818);
+}
+
+/* Stacked list for the mobile menu drawer: full-width rows with a touch-size target */
+.estate-nav--vertical {
+  flex-direction: column;
+  gap: 0;
+}
+
+.estate-nav--vertical .estate-nav__link {
+  display: block;
+  padding: 12px 0;
+  font-size: 16px;
+}

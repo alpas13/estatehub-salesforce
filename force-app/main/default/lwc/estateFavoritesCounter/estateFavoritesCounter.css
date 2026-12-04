@@ -1,0 +1,46 @@
+.estate-counter {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.estate-counter__badge {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  box-sizing: border-box;
+  border-radius: var(--slds-g-radius-border-pill, 15rem);
+  background: var(--estate-color-brand-base, #0d6e5d);
+  color: var(--estate-color-on-brand, #fff);
+  font-family: var(--estate-font-sans, sans-serif);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 18px;
+  text-align: center;
+}
+
+.estate-counter__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.estate-counter__icon {
+  width: 20px;
+  height: 20px;
+  fill: var(--estate-color-brand-base, #0d6e5d);
+}

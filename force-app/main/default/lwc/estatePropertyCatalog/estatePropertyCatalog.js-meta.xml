@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+  <apiVersion>65.0</apiVersion>
+  <isExposed>true</isExposed>
+  <masterLabel>Estate Property Catalog</masterLabel>
+  <description>Catalog host: search bar plus the GraphQL-backed property grid.</description>
+  <targets>
+    <target>lightningCommunity__Page</target>
+    <target>lightningCommunity__Default</target>
+  </targets>
+  <targetConfigs>
+    <targetConfig targets="lightningCommunity__Default">
+      <property name="pageSize" type="Integer" default="12" label="Page size" description="Number of properties per page." />
+      <property name="heading" type="String" default="Browse properties" label="Page heading" description="The heading displayed at the top of the property catalog page." />
+    </targetConfig>
+  </targetConfigs>
+</LightningComponentBundle>

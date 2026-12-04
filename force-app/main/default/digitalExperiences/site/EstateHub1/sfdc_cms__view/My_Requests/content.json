@@ -1,0 +1,76 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "My Requests",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "dxpStyle" : { },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"cba69006-0a99-4e25-ad7a-79ed0a56fd32\",\"columns\":[{\"UUID\":\"e0d9c74b-dfc7-4f45-9001-f635d61a5bf6\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : { },
+              "definition" : "c:estatePortalNav",
+              "id" : "c2b23022-f345-4fc9-9fd8-27a5a001eaae",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "dxpStyle" : { }
+              },
+              "definition" : "c:estatePortalMyRequests",
+              "id" : "48c616e8-714d-4045-b73b-d300e6fffdcc",
+              "type" : "component"
+            } ],
+            "id" : "e0d9c74b-dfc7-4f45-9001-f635d61a5bf6",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "cba69006-0a99-4e25-ad7a-79ed0a56fd32",
+          "type" : "component"
+        } ],
+        "id" : "518e971b-4991-4a1c-bb74-9ec1bc69b05d",
+        "name" : "content",
+        "title" : "Content",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "customHeadTags" : "",
+            "description" : "",
+            "dxpStyle" : { },
+            "pageTitle" : "My Requests",
+            "recordId" : "{!recordId}"
+          },
+          "definition" : "community_builder:seoAssistant",
+          "id" : "d9aee06d-d1ab-42dc-84f7-3d8ddb8e83ef",
+          "type" : "component"
+        } ],
+        "id" : "ae2d9c92-665b-4422-b775-428fc318626d",
+        "name" : "sfdcHiddenRegion",
+        "title" : "sfdcHiddenRegion",
+        "type" : "region"
+      } ],
+      "definition" : "community_layout:sldsFlexibleLayout",
+      "id" : "62e55b84-b930-453d-bdc4-fa266d50b731",
+      "type" : "component"
+    },
+    "dataProviders" : [ ],
+    "themeLayoutType" : "MArqDfXAqd3W7l3QEcSj3xQf2w4rtK",
+    "viewType" : "custom-requests"
+  },
+  "urlName" : "my-requests"
+}

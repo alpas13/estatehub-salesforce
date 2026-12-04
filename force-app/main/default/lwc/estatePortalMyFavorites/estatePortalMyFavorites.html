@@ -1,0 +1,30 @@
+<template>
+  <section class="estate-favorites" data-testid="favorites-list">
+    <template for:each={items} for:item="p">
+      <c-estate-property-card
+        key={p.id}
+        property={p}
+        variant="list"
+        show-favorite={showFavorite}
+        favorite-state={favoriteState}
+        onfavoritetoggle={handleFavoriteToggle}
+      ></c-estate-property-card>
+    </template>
+
+    <template if:true={isEmpty}>
+      <div class="estate-onboarding" data-testid="favorites-empty">
+        <h2 class="estate-onboarding__title">No favorites yet</h2>
+        <p class="estate-onboarding__text">
+          Save properties to compare them later.
+        </p>
+        <a class="estate-onboarding__cta" href="/properties"
+          >Browse properties</a
+        >
+      </div>
+    </template>
+
+    <template if:true={hasError}>
+      <c-estate-error-panel variant="error"></c-estate-error-panel>
+    </template>
+  </section>
+</template>

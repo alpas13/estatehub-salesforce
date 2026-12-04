@@ -1,0 +1,113 @@
+.estate-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--slds-g-font-scale-1, 0.875rem);
+  max-width: 62.5rem;
+}
+
+.estate-table th {
+  padding: 10px 0;
+  text-align: left;
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--estate-color-text-3, #747474);
+}
+
+.estate-table td {
+  padding: 14px 0;
+  border-top: 1px solid var(--estate-color-border-card, #e5e5e5);
+}
+
+.estate-table__property a {
+  color: var(--estate-color-brand-base, #0d6e5d);
+  text-decoration: none;
+  font-weight: 400;
+}
+
+.estate-table__property a:hover {
+  text-decoration: underline;
+}
+
+.estate-badge {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: var(--slds-g-radius-border-pill, 15rem);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.estate-badge_info {
+  background: var(--estate-color-info-bg, #e3effb);
+  color: var(--estate-color-info-text, #0b5cab);
+}
+
+.estate-badge_warning {
+  background: var(--estate-color-featured-bg, #fbefd9);
+  color: var(--estate-color-featured-text, #7a4a10);
+}
+
+.estate-badge_success {
+  background: var(--estate-color-success-bg, #e3f3e8);
+  color: var(--estate-color-success-text, #215c33);
+}
+
+.estate-badge_neutral {
+  background: var(--slds-g-color-surface-2, #f3f3f3);
+  color: var(--estate-color-text-2, #5c5c5c);
+}
+
+/* Phones: each row becomes a card. The explicit ARIA roles in the markup keep the table semantics. */
+@media (max-width: 599px) {
+  .estate-table,
+  .estate-table tbody {
+    display: block;
+  }
+
+  .estate-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+
+  .estate-table tr {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 4px 12px;
+    margin-bottom: 12px;
+    padding: 16px;
+    border: 1px solid var(--estate-color-border-card, #e5e5e5);
+    border-radius: var(--slds-g-radius-border-4, 1rem);
+  }
+
+  .estate-table td {
+    display: block;
+    padding: 0;
+    border-top: 0;
+  }
+
+  .estate-table__property {
+    grid-row: 1;
+    grid-column: 1;
+  }
+
+  .estate-table__status {
+    grid-row: 1;
+    grid-column: 2;
+  }
+
+  .estate-table td[data-label] {
+    grid-column: 1 / -1;
+    font-size: 13px;
+    color: var(--estate-color-text-2, #5c5c5c);
+  }
+
+  /* The second declaration hides the visual prefix from screen readers, which already hear the column header; browsers without CSS alt text keep the first */
+  .estate-table td[data-label]::before {
+    content: attr(data-label) ": ";
+    content: attr(data-label) ": " / "";
+  }
+}

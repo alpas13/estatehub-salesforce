@@ -1,0 +1,118 @@
+<template>
+  <template if:true={hasImages}>
+    <div
+      class="estate-gallery"
+      data-testid="gallery"
+      role="group"
+      aria-roledescription="carousel"
+      aria-label="Property photos"
+    >
+      <div class="estate-gallery__stage estate-media-placeholder">
+        <div class="estate-gallery__track" tabindex="-1">
+          <template for:each={slides} for:item="slide">
+            <div
+              key={slide.id}
+              class="estate-gallery__panel"
+              role="tabpanel"
+              id={slide.panelId}
+              aria-labelledby={slide.tabId}
+              aria-roledescription="slide"
+              aria-label={slide.positionLabel}
+              aria-hidden={slide.ariaHidden}
+              data-slide={slide.index}
+            >
+              <template if:false={slide.isBroken}>
+                <img
+                  class="estate-gallery__image"
+                  src={slide.url}
+                  alt={slide.alt}
+                  loading="lazy"
+                  data-id={slide.id}
+                  onerror={handleImageError}
+                />
+              </template>
+              <template if:true={slide.isBroken}>
+                <span class="slds-assistive-text">Photo unavailable</span>
+              </template>
+            </div>
+          </template>
+        </div>
+        <button
+          type="button"
+          class="estate-gallery__nav estate-gallery__nav_prev"
+          data-testid="gallery-prev"
+          aria-label="Previous image"
+          onclick={handlePrev}
+        >
+          <span aria-hidden="true">&#8249;</span>
+        </button>
+        <button
+          type="button"
+          class="estate-gallery__nav estate-gallery__nav_next"
+          data-testid="gallery-next"
+          aria-label="Next image"
+          onclick={handleNext}
+        >
+          <span aria-hidden="true">&#8250;</span>
+        </button>
+      </div>
+      <p class="estate-gallery__counter slds-assistive-text" role="status">
+        {positionLabel}
+      </p>
+      <div class="estate-gallery__dots" aria-hidden="true">
+        <template for:each={slides} for:item="slide">
+          <span key={slide.id} class={slide.dotClass}></span>
+        </template>
+      </div>
+      <div
+        class={thumbsClass}
+        onscroll={handleThumbsScroll}
+        role="tablist"
+        aria-label="Slides"
+        onkeydown={handleThumbKeyDown}
+      >
+        <template for:each={slides} for:item="slide">
+          <button
+            key={slide.id}
+            type="button"
+            class={slide.tabClass}
+            data-testid="gallery-thumb"
+            data-index={slide.index}
+            role="tab"
+            id={slide.tabId}
+            aria-controls={slide.panelId}
+            aria-selected={slide.ariaSelected}
+            aria-label={slide.positionLabel}
+            tabindex={slide.tabIndex}
+            onclick={handleThumbClick}
+          >
+            <template if:false={slide.isBroken}>
+              <img
+                class="estate-gallery__thumb-image"
+                src={slide.url}
+                alt=""
+                loading="lazy"
+                data-id={slide.id}
+                onerror={handleImageError}
+              />
+            </template>
+          </button>
+        </template>
+      </div>
+    </div>
+  </template>
+
+  <template if:true={isEmpty}>
+    <div class="estate-gallery__placeholder">
+      <p>No photos available.</p>
+    </div>
+  </template>
+
+  <template if:true={hasError}>
+    <c-estate-error-panel
+      variant="error"
+      compact="true"
+      friendly-message="Something went wrong while loading photos."
+    ></c-estate-error-panel>
+  </template>
+</template>

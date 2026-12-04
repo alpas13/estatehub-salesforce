@@ -1,0 +1,10 @@
+[
+  {
+    "sobject": "Property__c",
+    "files": ["properties.json"]
+  },
+  {
+    "sobject": "Property_Image__c",
+    "files": ["property-images.json"]
+  }
+]

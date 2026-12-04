@@ -1,0 +1,63 @@
+:host {
+  display: block;
+}
+
+.estate-calc__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-block-end: 0.625rem;
+}
+
+.estate-calc__field label {
+  font-size: 0.8125rem;
+  color: var(--estate-color-text-2, #5c5c5c);
+}
+
+.estate-calc__field input {
+  font: inherit;
+  font-size: 0.875rem;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.625rem;
+  border: 1px solid var(--slds-g-color-border-2, #747474);
+  border-radius: var(--slds-g-radius-border-2, 0.25rem);
+}
+
+.estate-calc__field input:focus-visible {
+  outline: 2px solid var(--estate-color-brand-base, #0d6e5d);
+  outline-offset: 1px;
+}
+
+.estate-calc__row {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.estate-calc__row .estate-calc__field {
+  flex: 1;
+}
+
+.estate-calc__result {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  margin-block-start: 1rem;
+  font-size: 0.875rem;
+}
+
+.estate-calc__result-label {
+  color: var(--estate-color-text-2, #5c5c5c);
+}
+
+.estate-calc__result-value {
+  font-weight: 600;
+  color: var(--estate-color-text-1, #181818);
+}
+
+.estate-calc__error {
+  margin-block-start: 0.5rem;
+  font-size: 0.8125rem;
+  color: var(--slds-g-color-error-base-40, #ba0517);
+}

@@ -1,0 +1,26 @@
+<template>
+  <p role="status" class="estate-results__count">{resultLine}</p>
+
+  <template if:true={hasChips}>
+    <div class="estate-results__chips">
+      <template for:each={chips} for:item="chip">
+        <span key={chip.key} class="estate-results__chip">
+          {chip.label}
+          <button
+            type="button"
+            class="estate-results__chip-remove"
+            data-key={chip.key}
+            aria-label={chip.ariaLabel}
+            onclick={handleRemoveChip}
+          >
+            <span aria-hidden="true">✕</span>
+          </button>
+        </span>
+      </template>
+
+      <button type="button" class="estate-results__reset" onclick={handleReset}>
+        Reset all
+      </button>
+    </div>
+  </template>
+</template>

@@ -1,0 +1,63 @@
+<template>
+  <section class="estate-calc" aria-label="Mortgage calculator">
+    <div class="estate-calc__field">
+      <label for="mc-down">Down payment</label>
+      <input
+        id="mc-down"
+        type="number"
+        min="0"
+        data-field="downPayment"
+        data-testid="mortgage-down"
+        value={downPayment}
+        oninput={handleInput}
+      />
+    </div>
+
+    <div class="estate-calc__row">
+      <div class="estate-calc__field">
+        <label for="mc-rate">Interest rate %</label>
+        <input
+          id="mc-rate"
+          type="number"
+          min="0"
+          step="0.1"
+          data-field="rate"
+          data-testid="mortgage-rate"
+          value={rate}
+          oninput={handleInput}
+        />
+      </div>
+      <div class="estate-calc__field">
+        <label for="mc-term">Term (years)</label>
+        <input
+          id="mc-term"
+          type="number"
+          min="1"
+          data-field="termYears"
+          data-testid="mortgage-term"
+          value={termYears}
+          oninput={handleInput}
+        />
+      </div>
+    </div>
+
+    <p class="estate-calc__result" role="status" data-testid="mortgage-result">
+      <span class="estate-calc__result-label">Est. monthly</span>
+      <span class="estate-calc__result-value">
+        <template if:true={isValid}>
+          <lightning-formatted-number
+            value={monthlyPayment}
+            format-style="currency"
+            currency-code={resolvedCurrency}
+            maximum-fraction-digits="0"
+          ></lightning-formatted-number>
+        </template>
+        <template if:false={isValid}>—</template>
+      </span>
+    </p>
+
+    <template if:false={isValid}>
+      <p class="estate-calc__error" role="alert">{validationMessage}</p>
+    </template>
+  </section>
+</template>

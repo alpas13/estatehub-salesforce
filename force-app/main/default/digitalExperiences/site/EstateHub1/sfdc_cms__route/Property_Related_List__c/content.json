@@ -1,0 +1,12 @@
+{
+  "type" : "sfdc_cms__route",
+  "title" : "Property Related List",
+  "contentBody" : {
+    "activeViewId" : "Property_Related_List",
+    "configurationTags" : [ ],
+    "pageAccess" : "UseParent",
+    "routeType" : "relatedlist-Property__c",
+    "urlPrefix" : "property"
+  },
+  "urlName" : "property-related-list"
+}

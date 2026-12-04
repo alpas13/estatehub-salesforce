@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningMessageChannel xmlns="http://soap.sforce.com/2006/04/metadata">
+    <masterLabel>FavoritesChannel</masterLabel>
+    <isExposed>true</isExposed>
+    <description>Favorites delta broadcast for the header counter.</description>
+    <lightningMessageFields>
+        <fieldName>delta</fieldName>
+        <description>+1 when added, -1 when removed</description>
+    </lightningMessageFields>
+    <lightningMessageFields>
+        <fieldName>total</fieldName>
+        <description>Authoritative favorites count after the toggle</description>
+    </lightningMessageFields>
+</LightningMessageChannel>

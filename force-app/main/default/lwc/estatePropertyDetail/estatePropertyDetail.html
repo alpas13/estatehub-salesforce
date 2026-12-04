@@ -1,0 +1,176 @@
+<template>
+  <template if:true={notFound}>
+    <c-estate-error-panel
+      variant="notFound"
+      friendly-message="Property not found."
+    ></c-estate-error-panel>
+  </template>
+
+  <template if:true={hasError}>
+    <c-estate-error-panel
+      variant="error"
+      friendly-message="Could not load this property. Please try again later."
+    ></c-estate-error-panel>
+  </template>
+
+  <template if:true={isReady}>
+    <article class="estate-detail" data-testid="property-detail">
+      <nav class="estate-detail__breadcrumb" aria-label="Breadcrumb">
+        <ol role="list">
+          <li><a href="/properties">Properties</a></li>
+          <li>{dto.city}</li>
+          <li aria-current="page">{dto.title}</li>
+        </ol>
+      </nav>
+      <div class="estate-detail__main">
+        <c-estate-property-gallery
+          property-id={dto.id}
+        ></c-estate-property-gallery>
+        <header class="estate-detail__header">
+          <p class="estate-detail__price estate-detail__price--inline">
+            <lightning-formatted-number
+              value={dto.price}
+              format-style="currency"
+              currency-code={dto.currencyIso}
+              maximum-fraction-digits="0"
+            ></lightning-formatted-number>
+            <template if:true={isRent}>
+              <span class="estate-detail__price-unit" aria-hidden="true"
+                >/ mo</span
+              >
+              <span class="slds-assistive-text">per month</span>
+            </template>
+          </p>
+          <h1 class="estate-detail__title">{dto.title}</h1>
+          <p class="estate-detail__meta">{metaLine}</p>
+          <p class="estate-detail__address">{addressLine}</p>
+        </header>
+
+        <dl class="estate-detail__facts">
+          <div class="estate-detail__fact">
+            <dt>Beds</dt>
+            <dd>{dto.bedrooms}</dd>
+          </div>
+          <div class="estate-detail__fact">
+            <dt>Baths</dt>
+            <dd>{dto.bathrooms}</dd>
+          </div>
+          <div class="estate-detail__fact">
+            <dt>Area</dt>
+            <dd>{dto.areaSqm} m²</dd>
+          </div>
+          <div class="estate-detail__fact">
+            <dt>Built</dt>
+            <dd>{dto.yearBuilt}</dd>
+          </div>
+        </dl>
+
+        <section class="estate-detail__description">
+          <h2 class="estate-detail__section-title">Description</h2>
+          <c-estate-rich-text
+            value={dto.descriptionRichText}
+          ></c-estate-rich-text>
+        </section>
+        <section class="estate-detail__map">
+          <h2 class="estate-detail__section-title">Location</h2>
+          <c-estate-property-map
+            latitude={dto.latitude}
+            longitude={dto.longitude}
+            title={dto.title}
+            address-text={addressLine}
+          ></c-estate-property-map>
+        </section>
+        <template if:true={showRequestSection}>
+          <section class="estate-detail__request">
+            <template if:true={requestFormVisible}>
+              <c-estate-viewing-request-form
+                property-id={dto.id}
+                property-summary={propertySummary}
+                onsubmitted={handleRequestSubmitted}
+                oncancel={handleRequestCancel}
+              ></c-estate-viewing-request-form>
+            </template>
+            <template if:true={requestSubmitted}>
+              <p
+                class="estate-detail__request-done"
+                data-testid="request-confirmation"
+                role="status"
+                tabindex="-1"
+              >
+                Request sent — we'll contact you to confirm a time.
+              </p>
+            </template>
+          </section>
+        </template>
+        <template if:true={offerFormVisible}>
+          <section class="estate-detail__offer">
+            <template if:true={offerFormVisible}>
+              <c-estate-offer-form
+                property-id={dto.id}
+                contact-id={myContactId}
+                property-summary={offerSummary}
+                oncancel={handleOfferCancel}
+              ></c-estate-offer-form>
+            </template>
+          </section>
+        </template>
+      </div>
+
+      <aside class="estate-detail__rail">
+        <p
+          class="estate-detail__price estate-detail__price--rail"
+          data-testid="mortgage-price"
+        >
+          <lightning-formatted-number
+            value={dto.price}
+            format-style="currency"
+            currency-code={dto.currencyIso}
+            maximum-fraction-digits="0"
+          ></lightning-formatted-number>
+          <template if:true={isRent}>
+            <span class="estate-detail__price-unit" aria-hidden="true"
+              >/ mo</span
+            >
+            <span class="slds-assistive-text">per month</span>
+          </template>
+        </p>
+        <div class="estate-detail__actions">
+          <button
+            type="button"
+            class="estate-detail__request-cta"
+            data-testid="request-cta"
+            onclick={handleRequestOpen}
+          >
+            Request a viewing
+          </button>
+          <div class="estate-detail__secondary-ctas">
+            <template if:true={showFavorite}>
+              <c-estate-favorite-button
+                property-id={dto.id}
+                initial-state={favoriteState}
+                variant={favoriteVariant}
+              ></c-estate-favorite-button>
+            </template>
+            <button
+              type="button"
+              class="estate-detail__offer-cta"
+              data-testid="offer-cta"
+              onclick={handleOfferOpen}
+            >
+              Make an offer
+            </button>
+          </div>
+        </div>
+        <template if:false={isRent}>
+          <section class="estate-detail__calculator">
+            <h2 class="estate-detail__rail-title">Mortgage calculator</h2>
+            <c-estate-mortgage-calculator
+              default-price={dto.price}
+              currency-code={dto.currencyIso}
+            ></c-estate-mortgage-calculator>
+          </section>
+        </template>
+      </aside>
+    </article>
+  </template>
+</template>

@@ -1,0 +1,97 @@
+<template>
+  <header role="banner" class="estate-header">
+    <a href="/" class="estate-header__logo">
+      <span class="estate-header__logo-mark" aria-hidden="true"></span>
+      <span class="estate-header__logo-text">EstateHub</span>
+    </a>
+    <c-estate-navigation-menu
+      menu-name="Default_Navigation"
+    ></c-estate-navigation-menu>
+    <template if:false={isGuest}>
+      <div class="estate-header__counter">
+        <slot name="counter">
+          <c-estate-favorites-counter></c-estate-favorites-counter>
+        </slot>
+      </div>
+    </template>
+    <template if:true={isGuest}>
+      <div class="estate-header__auth">
+        <a
+          href={loginUrl}
+          class="estate-header__login"
+          data-testid="header-login"
+          >Log in</a
+        >
+        <a
+          href={registerUrl}
+          class="estate-header__register"
+          data-testid="header-register"
+          >Sign up</a
+        >
+      </div>
+    </template>
+    <template if:false={isGuest}>
+      <c-estate-user-menu></c-estate-user-menu>
+    </template>
+    <button
+      type="button"
+      class="estate-hamburger"
+      data-testid="header-hamburger"
+      aria-expanded={menuExpanded}
+      onclick={openMenu}
+    >
+      <svg
+        class="estate-hamburger__icon"
+        viewBox="0 0 24 24"
+        aria-hidden="true"
+        focusable="false"
+      >
+        <path d="M4 7h16M4 12h16M4 17h16"></path>
+      </svg>
+      <span class="slds-assistive-text">Menu</span>
+    </button>
+  </header>
+  <dialog
+    class="estate-header__drawer"
+    aria-label="Menu"
+    onclick={handleDrawerClick}
+    onclose={handleDrawerClose}
+  >
+    <button
+      type="button"
+      class="estate-header__drawer-close"
+      aria-label="Close menu"
+      onclick={closeMenu}
+    >
+      <span aria-hidden="true">✕</span>
+    </button>
+    <c-estate-navigation-menu
+      menu-name="Default_Navigation"
+      orientation="vertical"
+    ></c-estate-navigation-menu>
+    <template if:true={isGuest}>
+      <a
+        href={loginUrl}
+        class="estate-header__drawer-login"
+        data-testid="drawer-login"
+        >Log in</a
+      >
+      <a
+        href={registerUrl}
+        class="estate-header__drawer-register"
+        data-testid="drawer-register"
+        >Sign up</a
+      >
+    </template>
+    <template if:false={isGuest}>
+      <nav class="estate-header__drawer-account" aria-label="My account">
+        <ul>
+          <template for:each={accountLinks} for:item="link">
+            <li key={link.path}><a href={link.url}>{link.label}</a></li>
+          </template>
+          <li><a href={logoutUrl}>Log out</a></li>
+        </ul>
+      </nav>
+    </template>
+  </dialog>
+</template>
